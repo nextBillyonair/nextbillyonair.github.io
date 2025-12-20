@@ -243,12 +243,12 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
-  # portfolio:
-    # output: true
-    # permalink: /:collection/:path/
   patents:
     output: true
     permalink: /:collection/:path/
+  # portfolio:
+    # output: true
+    # permalink: /:collection/:path/
 
 
 # These settings control how pages and collections are included in the site
@@ -284,6 +284,15 @@ defaults:
   - scope:
       path: ""
       type: publications
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      comments: true
+  # _publications
+  - scope:
+      path: ""
+      type: patents
     values:
       layout: single
       author_profile: true
