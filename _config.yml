@@ -3,7 +3,7 @@
 # This config file is meant for settings that affect your entire site, values
 # which you are expected to set up once and rarely need to edit after that.
 # For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve -l -H localhost`. If you change this file, please restart the 
+# `jekyll serve -l -H localhost`. If you change this file, please restart the
 # server process.
 
 # Basic Site Settings
@@ -25,7 +25,7 @@ author:
   # Biographic information
   avatar           : "IMG_8371.png"
   name             : "William Watson"
-  pronouns         : # example: "she/her"  
+  pronouns         : # example: "she/her"
   bio              : "Hi I'm Bill! I am currently an AI Researcher at Millennium Management. I was fortunate to be advised by Professor Manuela Veloso at J.P.Morgan and Professor Scott Smith at Johns Hopkins!"
   location         : "New York City"
   employer         : "Johns Hopkins / Millennium Management"
@@ -52,8 +52,8 @@ author:
   codepen          : # Username
   dribbble         : # Username
   github           : "nextBillyonair"
-  kaggle           : # Username  
-  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
+  kaggle           : # Username
+  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")
 
   # Social media
   artstation       : # Username
@@ -87,7 +87,7 @@ publication_category:
   books:
     title: 'Books'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Journal Articles'
   conferences:
     title: 'Conference Papers'
 
