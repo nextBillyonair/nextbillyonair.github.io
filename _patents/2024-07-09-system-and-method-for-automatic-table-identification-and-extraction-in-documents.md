@@ -1,6 +1,7 @@
 ---
 title: "System and Method for Automatic Table Identification and Extraction in Documents"
 collection: patents
+category: applications
 type: "Patent Application"
 permalink: /patents/system-and-method-for-automatic-table-identification-and-extraction-in-documents
 venue: "U.S. Patent Application (JPMorgan Chase & Co.)"

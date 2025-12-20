@@ -1,6 +1,7 @@
 ---
 title: "Method and System for Forecasting Market Activity"
 collection: patents
+category: applications
 type: "Patent Application"
 permalink: /patents/method-and-system-for-forecasting-market-activity
 venue: "U.S. Patent Application (JPMorgan Chase & Co.)"

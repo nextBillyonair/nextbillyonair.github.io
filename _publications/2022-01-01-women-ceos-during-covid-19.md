@@ -1,7 +1,7 @@
 ---
 title: "Leadership In Turbulent Times: Women CEOs During COVID-19"
 collection: publications
-category: manuscripts
+category: other
 permalink: /publication/2022-01-01-women-ceos-during-covid-19
 excerpt: "Analyzes leadership strategies of women CEOs during COVID-19 using large-scale earnings call data."
 date: 2022-01-01

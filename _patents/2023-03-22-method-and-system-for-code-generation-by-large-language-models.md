@@ -1,10 +1,11 @@
 ---
 title: "Method and System for Code Generation by Large Language Models"
 collection: patents
-type: "Patent Application"
+category: allowed
+type: "Allowed Application"
 permalink: /patents/method-and-system-for-code-generation-by-large-language-models
 venue: "U.S. Patent Application (JPMorgan Chase & Co.)"
-date: 2023-03-22
+date: 2025-12-03
 location: "United States"
 ---
 

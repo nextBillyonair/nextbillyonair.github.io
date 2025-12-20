@@ -1,6 +1,7 @@
 ---
 title: "System and Method for Generating Order Agnostic Dynamic Citation Network"
 collection: patents
+category: granted
 type: "Granted Patent"
 permalink: /patents/system-and-method-for-generating-order-agnostic-dynamic-citation-network
 venue: "U.S. Patent (JPMorgan Chase & Co.)"

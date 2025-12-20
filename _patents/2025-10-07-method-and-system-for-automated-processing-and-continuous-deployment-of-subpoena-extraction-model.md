@@ -1,6 +1,7 @@
 ---
 title: "Method and System for Automated Processing and Continuous Deployment of Subpoena Extraction Model"
 collection: patents
+category: granted
 type: "Granted Patent"
 permalink: /patents/method-and-system-for-automated-processing-and-continuous-deployment-of-subpoena-extraction-model
 venue: "U.S. Patent (JPMorgan Chase & Co.)"

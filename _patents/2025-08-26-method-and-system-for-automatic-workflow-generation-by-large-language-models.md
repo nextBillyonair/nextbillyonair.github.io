@@ -1,6 +1,7 @@
 ---
 title: "Method and System for Automatic Workflow Generation by Large Language Models"
 collection: patents
+category: granted
 type: "Granted Patent"
 permalink: /patents/method-and-system-for-automatic-workflow-generation-by-large-language-models
 venue: "U.S. Patent (JPMorgan Chase & Co.)"

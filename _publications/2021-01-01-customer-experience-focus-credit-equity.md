@@ -1,7 +1,7 @@
 ---
 title: "Customer Experience Focus Can Improve Equity And Credit Performance"
 collection: publications
-category: manuscripts
+category: other
 permalink: /publication/2021-01-01-customer-experience-focus-credit-equity
 excerpt: "Shows that prioritizing customer experience leads to better equity and credit performance outcomes."
 date: 2021-01-01

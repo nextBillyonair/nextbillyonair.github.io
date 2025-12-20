@@ -1,7 +1,7 @@
 ---
 title: "No One Size Fits All: QueryBandits for Hallucination Mitigation"
 collection: publications
-category: manuscripts
+category: preprint
 permalink: /publication/2026-01-01-no-one-size-fits-all-querybandits
 excerpt: "Online per-query rewrites adapt on the fly, prove no one-size-fits-all, and cut hallucinations on closed LLMs."
 date: 2026-01-01

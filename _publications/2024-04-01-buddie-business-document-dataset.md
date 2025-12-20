@@ -1,7 +1,7 @@
 ---
 title: "BuDDIE: A Business Document Dataset for Multi-task Information Extraction"
 collection: publications
-category: conferences
+category: workshops
 permalink: /publication/2024-04-01-buddie-business-document-dataset
 excerpt: "Introduces BuDDIE, a large-scale dataset of business documents annotated for multiple information extraction tasks."
 date: 2024-04-01

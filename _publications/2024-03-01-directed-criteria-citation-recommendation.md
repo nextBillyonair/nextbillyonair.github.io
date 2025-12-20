@@ -1,7 +1,7 @@
 ---
 title: "Directed Criteria Citation Recommendation and Ranking Through Link Prediction"
 collection: publications
-category: conferences
+category: other
 permalink: /publication/2024-03-01-directed-criteria-citation-recommendation
 excerpt: "Applies link prediction to recommend and rank financial citations through graph-based methods."
 date: 2024-03-01

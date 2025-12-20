@@ -1,6 +1,7 @@
 ---
 title: "Method and System for Analyzing Natural Language Data by Using Domain-Specific Language Models"
 collection: patents
+category: granted
 type: "Granted Patent"
 permalink: /patents/method-and-system-for-analyzing-natural-language-data-by-using-domain-specific-language-models
 venue: "U.S. Patent (JPMorgan Chase & Co.)"

@@ -1,6 +1,7 @@
 ---
 title: "Method & System of Training an Encoder Classifier Model in Predicting Hallucination of a Machine Learning Model before Generation of a Query"
 collection: patents
+category: applications
 type: "Patent Application"
 permalink: /patents/method-and-system-of-training-an-encoder-classifier-model-in-predicting-hallucination-before-generation-of-a-query
 venue: "U.S. Patent Application (JPMorgan Chase & Co.)"

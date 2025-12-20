@@ -1,7 +1,7 @@
 ---
 title: "MultiQ&A: An Analysis in Measuring Robustness via Automated Crowdsourcing of Question Perturbations and Answers"
 collection: publications
-category: conferences
+category: workshops
 permalink: /publication/2025-02-01-multiqa-robustness-question-perturbations
 excerpt: "Designs a perturbation analysis to benchmark LLM robustness by sampling perturbed questions and answers."
 date: 2025-02-01

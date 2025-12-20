@@ -1,6 +1,7 @@
 ---
 title: "Method and System for Information Extraction and Aggregation"
 collection: patents
+category: applications
 type: "Patent Application"
 permalink: /patents/method-and-system-for-information-extraction-and-aggregation
 venue: "U.S. Patent Application (JPMorgan Chase & Co.)"

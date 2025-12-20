@@ -1,6 +1,7 @@
 ---
 title: "System and Method for Vision-Assisted Approach for Graph Structured Extraction In Various Types of Documents"
 collection: patents
+category: applications
 type: "Patent Application"
 permalink: /patents/system-and-method-for-vision-assisted-approach-for-graph-structured-extraction-in-various-types-of-documents
 venue: "U.S. Patent Application (JPMorgan Chase & Co.)"

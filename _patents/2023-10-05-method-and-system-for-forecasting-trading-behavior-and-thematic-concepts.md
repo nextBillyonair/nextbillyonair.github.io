@@ -1,6 +1,7 @@
 ---
 title: "Method and System for Forecasting Trading Behavior and Thematic Concepts"
 collection: patents
+category: applications
 type: "Patent Application"
 permalink: /patents/method-and-system-for-forecasting-trading-behavior-and-thematic-concepts
 venue: "U.S. Patent Application (JPMorgan Chase & Co.)"

@@ -1,6 +1,7 @@
 ---
 title: "System for Document Ranking by Phrase Importance"
 collection: patents
+category: granted
 type: "Granted Patent"
 permalink: /patents/system-for-document-ranking-by-phrase-importance
 venue: "U.S. Patent (S&P Global)"

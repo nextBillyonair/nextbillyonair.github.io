@@ -1,7 +1,7 @@
 ---
 title: "TASER: Table Agents for Schema-guided Extraction and Recommendation"
 collection: publications
-category: manuscripts
+category: preprint
 permalink: /publication/2025-08-01-taser-table-agents-schema-guided
 excerpt: "Proposes schema-guided table agents for extraction and recommendation in financial and structured data domains."
 date: 2025-08-01

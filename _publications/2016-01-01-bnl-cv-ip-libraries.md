@@ -1,7 +1,7 @@
 ---
 title: "Development of Computer Vision and Image Processing Libraries at the National Synchrotron Light Source - II"
 collection: publications
-category: manuscripts
+category: other
 permalink: /publication/2016-01-01-bnl-cv-ip-libraries
 excerpt: "Documents CV/ML libraries built at Brookhaven Lab for synchrotron imaging and scientific data processing."
 date: 2016-01-01

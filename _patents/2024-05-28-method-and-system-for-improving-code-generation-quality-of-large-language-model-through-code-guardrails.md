@@ -1,6 +1,7 @@
 ---
 title: "Method and System for Improving Code Generation Quality of Large Language Model Through Code Guardrails"
 collection: patents
+category: applications
 type: "Patent Application"
 permalink: /patents/method-and-system-for-improving-code-generation-quality-of-large-language-model-through-code-guardrails
 venue: "U.S. Patent Application (JPMorgan Chase & Co.)"
