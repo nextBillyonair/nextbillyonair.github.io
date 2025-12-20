@@ -1,152 +1,448 @@
 {
   "basics": {
-    "name": "Your Sidebar Name",
-    "email": "none@example.org",
+    "name": "William (Bill) Watson",
+    "email": "",
     "phone": "",
-    "website": "https://academicpages.github.io",
-    "summary": "Currently employed at Red Brick University. Short biography for the left-hand sidebar",
+    "website": "https://nextbillyonair.github.io",
+    "summary": "Research on autonomous, adaptive AI agents for asymmetric environments that personalize at test-time, with a focus on privacy, learning from limited feedback, dynamic memory systems, and maintaining diverse, uncorrelated behaviors.",
     "location": {
       "address": "",
       "postalCode": "",
-      "city": "Earth",
+      "city": "New York City",
       "countryCode": "US",
-      "region": ""
+      "region": "NY"
     },
     "profiles": [
       {
         "network": "Google Scholar",
         "username": "",
-        "url": "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+        "url": "https://scholar.google.com/citations?user=4pujax8AAAAJ"
       },
       {
         "network": "ORCID",
         "username": "",
-        "url": "https://orcid.org/yourorcidurl"
+        "url": "https://orcid.org/0000-0001-5516-262X"
       },
       {
         "network": "GitHub",
-        "username": "academicpages",
-        "url": "https://github.com/academicpages"
+        "username": "nextbillyonair",
+        "url": "https://github.com/nextbillyonair"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "nextbillyonair",
+        "url": "https://www.linkedin.com/in/nextbillyonair"
       }
     ]
   },
-  "work": [],
-  "education": [
+  "work": [
     {
-      "institution": "GitHub University",
-      "area": "Ph.D in Version Control Theory",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2018",
-      "gpa": null,
-      "courses": []
+      "company": "Millennium Management",
+      "position": "AI Scientist, Core Artificial Intelligence Technology",
+      "website": "",
+      "startDate": "2024-06-01",
+      "endDate": "",
+      "summary": "Agentic systems, retrieval, memory, and evaluation for enterprise LLM platforms.",
+      "highlights": [
+      ]
     },
     {
-      "institution": "GitHub University",
-      "area": "M.S. in Jekyll",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2014",
-      "gpa": null,
-      "courses": []
+      "company": "JPMorgan Chase & Co.",
+      "position": "AI Research Lead & Vice President, AI Research (Supervisor: Manuela Veloso)",
+      "website": "",
+      "startDate": "2021-12-01",
+      "endDate": "2024-05-01",
+      "summary": "LLM/agent research for legal, retrieval, and reliability systems.",
+      "highlights": [
+        "Developed HalluciBot (AAAI 2025 Oral) for pre-generation hallucination-risk prediction and routing.",
+        "Created LAW (COLING 2025 Oral; U.S. 12,298,970) for interactive querying over legal contracts; powered by FlowMind (ICAIF 2023).",
+        "Introduced HiddenTables (EMNLP 2023) and developed BizGraphQA (SIGIR 2023)."
+      ]
     },
     {
-      "institution": "GitHub University",
-      "area": "B.S. in GitHub",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2012",
-      "gpa": null,
-      "courses": []
+      "company": "S&P Global",
+      "position": "Data Scientist, Ratings Data Science",
+      "website": "",
+      "startDate": "2019-06-01",
+      "endDate": "2021-11-01",
+      "summary": "Multimodal document understanding, semantic search, and NLP research for financial/risk workflows.",
+      "highlights": [
+        "Built a tabular auto-extractor (ICAIF 2020) to structure tables from image documents.",
+        "Patented a ratings criteria semantic search & citation ranking engine (U.S. Patent 11,328,022).",
+        "NLP research on earnings calls for Women CEOs During COVID-19 (AZBEES Gold Regional Award)."
+      ]
     }
   ],
-  "skills": [],
+  "education": [
+    {
+      "institution": "The Johns Hopkins University",
+      "area": "M.S.E. in Computer Science",
+      "studyType": "",
+      "startDate": "2018-08-01",
+      "endDate": "2019-05-01",
+      "gpa": null,
+      "courses": [
+        "Computer Vision",
+        "Machine Translation",
+        "Human-Robot Interaction",
+        "Deep Learning",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "institution": "The Johns Hopkins University",
+      "area": "B.S. in Computer Science; Minor in Applied Mathematics & Statistics",
+      "studyType": "",
+      "startDate": "2014-08-01",
+      "endDate": "2018-05-01",
+      "gpa": null,
+      "courses": [
+        "Computer Vision",
+        "Machine Translation",
+        "Human-Robot Interaction",
+        "Deep Learning",
+        "Artificial Intelligence"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming",
+      "level": "",
+      "keywords": [
+        "Python",
+        "LaTeX",
+        "SQL",
+        "JavaScript",
+        "HTML/CSS",
+        "Java",
+        "C/C++",
+        "OCaml"
+      ]
+    },
+    {
+      "name": "Machine Learning & Data Science",
+      "level": "",
+      "keywords": [
+        "PyTorch",
+        "TensorFlow",
+        "Transformers",
+        "OpenCV",
+        "Scikit-Learn",
+        "Tesseract OCR"
+      ]
+    },
+    {
+      "name": "Cloud, Web, & DevOps",
+      "level": "",
+      "keywords": [
+        "MCP",
+        "AWS",
+        "Docker",
+        "Redis",
+        "FastAPI",
+        "React",
+        "Streamlit",
+        "Git",
+        "Gunicorn",
+        "Plotly",
+        "OpenSearch/Elasticsearch"
+      ]
+    },
+    {
+      "name": "Research Interests",
+      "level": "",
+      "keywords": [
+        "Reinforcement Learning",
+        "Retrieval-Augmented Generation (RAG)",
+        "Interpretability",
+        "Embodied AI",
+        "Agents"
+      ]
+    }
+  ],
   "languages": [],
   "interests": [],
   "references": [],
   "publications": [
     {
-      "name": "Paper Title Number 1",
-      "publisher": "Journal 1",
-      "releaseDate": "2009-10-01",
-      "website": "https://academicpages.github.io/files/paper1.pdf",
-      "summary": "This paper is about the number 1. The number 2 is left for future work."
+      "name": "Is There No Such Thing as a Bad Question? H4R: HalluciBot For Ratiocination, Rewriting, Ranking, and Routing",
+      "publisher": "AAAI 2025 (Oral - Top 4%)",
+      "releaseDate": "2024-04-01",
+      "website": "https://arxiv.org/abs/2404.12535",
+      "summary": "HalluciBot predicts hallucination risk before LLM generation and routes/rewrites queries for safer reasoning."
     },
     {
-      "name": "Paper Title Number 2",
-      "publisher": "Journal 1",
-      "releaseDate": "2010-10-01",
-      "website": "https://academicpages.github.io/files/paper2.pdf",
-      "summary": "This paper is about the number 2. The number 3 is left for future work."
+      "name": "LAW: Legal Agentic Workflows for Custody and Fund Services Contracts",
+      "publisher": "COLING 2025 (Oral - Top 15%)",
+      "releaseDate": "2024-12-01",
+      "website": "https://arxiv.org/abs/2412.11063",
+      "summary": "Agentic workflow system for interactive querying over legal contracts."
     },
     {
-      "name": "Paper Title Number 3",
-      "publisher": "Journal 1",
-      "releaseDate": "2015-10-01",
-      "website": "https://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about the number 3. The number 4 is left for future work."
+      "name": "FISHNET: Financial Intelligence from Sub-querying, Harmonizing, Neural-Conditioning, Expert Swarms, and Task Planning",
+      "publisher": "ICAIF 2024",
+      "releaseDate": "2024-10-01",
+      "website": "https://arxiv.org/abs/2410.19727",
+      "summary": "Modular system combining sub-querying and expert swarms for financial intelligence tasks."
     },
     {
-      "name": "Paper Title Number 4",
-      "publisher": "GitHub Journal of Bugs",
-      "releaseDate": "2024-02-17",
-      "website": "https://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about fixing template issue #693."
+      "name": "HiddenTables & PyQTax: A Cooperative Game and Dataset For TableQA to Ensure Scale and Data Privacy Across a Myriad of Taxonomies",
+      "publisher": "EMNLP 2023",
+      "releaseDate": "2024-06-01",
+      "website": "https://arxiv.org/abs/2406.10803",
+      "summary": "Privacy-preserving TableQA game/dataset; improves discovery and highlights schema/compositional weaknesses."
+    },
+    {
+      "name": "FlowMind: Automatic Workflow Generation with LLMs",
+      "publisher": "ICAIF 2023 (Best Poster Runner-Up)",
+      "releaseDate": "2024-04-01",
+      "website": "https://arxiv.org/abs/2404.13050",
+      "summary": "Automatically generates and refines agentic workflows with LLMs."
+    },
+    {
+      "name": "BizGraphQA: A Dataset for Image-based Inference over Graph-structured Diagrams from Business Domains",
+      "publisher": "SIGIR 2023",
+      "releaseDate": "2023-01-01",
+      "website": "",
+      "summary": "Dataset for question answering over graph-structured business diagrams."
+    },
+    {
+      "name": "Financial Table Extraction in Image Documents",
+      "publisher": "ICAIF 2020 (Oral)",
+      "releaseDate": "2024-05-01",
+      "website": "https://arxiv.org/abs/2405.05260",
+      "summary": "Deep learning pipeline for detecting and transcribing financial tables in images while preserving structure."
+    },
+    {
+      "name": "Modeling Color Terminology Across Thousands of Languages",
+      "publisher": "EMNLP-IJCNLP 2019",
+      "releaseDate": "2019-10-01",
+      "website": "https://arxiv.org/abs/1910.01531",
+      "summary": "Cross-linguistic modeling of color terminology across many languages."
+    },
+    {
+      "name": "QueryBandits for Hallucination Mitigation: Exploiting Semantic Features for No-Regret Rewriting",
+      "publisher": "NeurIPS 2025 LAW (Workshop)",
+      "releaseDate": "2025-08-01",
+      "website": "https://arxiv.org/abs/2508.16697",
+      "summary": "Contextual bandits for adaptive query rewriting to mitigate hallucinations."
+    },
+    {
+      "name": "MultiQ&A: An Analysis in Measuring Robustness via Automated Crowdsourcing of Question Perturbations and Answers",
+      "publisher": "AAAI 2025 PDLM (Workshop - Oral)",
+      "releaseDate": "2025-02-01",
+      "website": "https://arxiv.org/abs/2502.03711",
+      "summary": "Robustness analysis using automated perturbations and answer collection."
+    },
+    {
+      "name": "BuDDIE: A Business Document Dataset for Multi-task Information Extraction",
+      "publisher": "COLING 2025 FinNLP+FNP+LLMFinLegal (Workshop - Oral)",
+      "releaseDate": "2024-04-01",
+      "website": "https://arxiv.org/abs/2404.04003",
+      "summary": "Multi-task information extraction dataset for business documents."
+    },
+    {
+      "name": "Directed Criteria Citation Recommendation and Ranking Through Link Prediction",
+      "publisher": "ICAIF 2020 (Extended Abstract)",
+      "releaseDate": "2024-03-01",
+      "website": "https://arxiv.org/abs/2403.18855",
+      "summary": "Link prediction approach for recommending and ranking financial citations."
+    },
+    {
+      "name": "Customer Experience Focus Can Improve Equity And Credit Performance",
+      "publisher": "S&P Global Special Reports",
+      "releaseDate": "2021-01-01",
+      "website": "",
+      "summary": "Report on the relationship between customer experience focus and equity/credit performance."
+    },
+    {
+      "name": "Leadership In Turbulent Times: Women CEOs During COVID-19",
+      "publisher": "S&P Global Special Reports (AZBEES Gold Regional Award)",
+      "releaseDate": "2022-01-01",
+      "website": "",
+      "summary": "Analysis of leadership strategies of women CEOs during COVID-19 using earnings call data."
+    },
+    {
+      "name": "Development of Computer Vision and Image Processing Libraries at the National Synchrotron Light Source - II",
+      "publisher": "BNL Internship Reports 2016 (U.S. DOE, Brookhaven National Laboratory)",
+      "releaseDate": "2016-01-01",
+      "website": "",
+      "summary": "CV/ML library development for synchrotron imaging and scientific data processing."
+    },
+    {
+      "name": "QUILL: Questions into Layout & Logic, or Learning How to Ask-Then-Draw for Guided Infographic Generation with Controllable Diffusion",
+      "publisher": "ACL 2026 (Target Submission)",
+      "releaseDate": "2026-01-01",
+      "website": "",
+      "summary": "Guided infographic generation from QA-derived layout and logic constraints."
+    },
+    {
+      "name": "Stop Agreeing: Constrained GRPO with Answerer Ensembles for Sycophancy-Resistant Two-Stage QA",
+      "publisher": "ACL 2026 (Target Submission)",
+      "releaseDate": "2026-01-01",
+      "website": "",
+      "summary": "Constrained GRPO approach to reduce sycophancy and prompt-lottery variance in two-stage QA."
+    },
+    {
+      "name": "Keeping TABs: Genetic Memory for Online Continual Learning with Thompson-Sampled Agentic Buffers",
+      "publisher": "ACL 2026 (Target Submission)",
+      "releaseDate": "2026-01-01",
+      "website": "",
+      "summary": "Thompson-sampled agentic buffers for genetic memory in online continual learning."
+    },
+    {
+      "name": "No One Size Fits All: QueryBandits for Hallucination Mitigation",
+      "publisher": "ICLR 2026 (Under Review)",
+      "releaseDate": "2026-01-01",
+      "website": "",
+      "summary": "Online per-query rewrites that adapt on the fly to reduce hallucinations."
+    },
+    {
+      "name": "What Makes a Good Query? Measuring the Impact of Human-Confusing Linguistic Features on LLM Performance",
+      "publisher": "EACL 2026 (Under Review)",
+      "releaseDate": "2026-01-01",
+      "website": "",
+      "summary": "Measures how human-confusing linguistic features affect LLM performance."
+    },
+    {
+      "name": "TASER: Table Agents for Schema-guided Extraction and Recommendation",
+      "publisher": "EACL 2026 (Under Review)",
+      "releaseDate": "2025-08-01",
+      "website": "https://arxiv.org/abs/2508.13404",
+      "summary": "Schema-guided table agents for extraction and recommendation in structured domains."
+    },
+    {
+      "name": "System and Method for Generating Order Agnostic Dynamic Citation Network",
+      "publisher": "U.S. Patent",
+      "releaseDate": "2025-10-14",
+      "website": "",
+      "summary": "U.S.Patent12,443,662 • FiledJune14,2024 • IssuedOctober14,2025 • PatentLink • JPMorganChase&Co."
+    },
+    {
+      "name": "Method and System for Automated Processing and Continuous Deployment of Subpoena Extraction Model",
+      "publisher": "U.S. Patent",
+      "releaseDate": "2025-10-07",
+      "website": "",
+      "summary": "U.S.Patent12,437,572 • FiledNovember21,2022 • IssuedOctober7,2025 • PatentLink • JPMorganChase&Co."
+    },
+    {
+      "name": "Method and System for Automatic Workflow Generation by Large Language Models",
+      "publisher": "U.S. Patent",
+      "releaseDate": "2025-08-26",
+      "website": "",
+      "summary": "U.S.Patent12,399,691 • FiledAugust24,2023 • IssuedAugust26,2025 • PatentLink • JPMorganChase&Co."
+    },
+    {
+      "name": "Method and System for Analyzing Natural Language Data by Using Domain-Specific Language Models",
+      "publisher": "U.S. Patent",
+      "releaseDate": "2025-04-30",
+      "website": "",
+      "summary": "U.S.Patent12,298,970 • FiledJuly3,2023 • IssuedApril30,2025 • PatentLink • JPMorganChase&Co."
+    },
+    {
+      "name": "System for Document Ranking by Phrase Importance",
+      "publisher": "U.S. Patent",
+      "releaseDate": "2022-04-20",
+      "website": "",
+      "summary": "U.S.Patent11,328,022 • FiledMarch17,2020 • IssuedApril20,2022 • PatentLink • S&PGlobal"
+    },
+    {
+      "name": "Method and System for Information Extraction and Aggregation",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2024-08-27",
+      "website": "",
+      "summary": "U.S.PatentApp.18/816,826 • FiledAugust27th,2024 • JPMorganChase&Co."
+    },
+    {
+      "name": "Method & System of Training an Encoder Classifier Model in Predicting Hallucination of a Machine Learning Model before Generation of a Query",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2024-08-15",
+      "website": "",
+      "summary": "U.S.PatentApp.18/806,279 • FiledAugust15th,2024 • JPMorganChase&Co."
+    },
+    {
+      "name": "System and Method for Automatic Table Identification and Extraction in Documents",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2024-07-09",
+      "website": "",
+      "summary": "U.S.PatentApp.18/767,115 • FiledJuly9,2024 • JPMorganChase&Co."
+    },
+    {
+      "name": "Method and System for Improving Code Generation Quality of Large Language Model Through Code Guardrails",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2024-05-28",
+      "website": "",
+      "summary": "U.S.PatentApp.18/675,688 • FiledMay28,2024 • ApplicationLink • JPMorganChase&Co."
+    },
+    {
+      "name": "System and Method for Vision-Assisted Approach for Graph Structured Extraction In Various Types of Documents",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2024-05-16",
+      "website": "",
+      "summary": "U.S.PatentApp.18/666,318 • FiledMay16,2024 • ApplicationLink • JPMorganChase&Co."
+    },
+    {
+      "name": "System and Method for Implementing a Model That Predicts the Probability of Hallucination For Any Query Imposed to an LLM",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2024-04-09",
+      "website": "",
+      "summary": "U.S.PatentApp.18/630,641 • FiledApril9,2024 • ApplicationLink • JPMorganChase&Co."
+    },
+    {
+      "name": "Method and System for Performing Table Question Answering Tasks While Preserving Data Privacy",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2023-12-11",
+      "website": "",
+      "summary": "U.S.PatentApp.18/535,428 • FiledDecember11,2023 • AllowedNovember21,2025 • ApplicationLink • JPMorganChase&Co."
+    },
+    {
+      "name": "Method and System for Evaluating Artificial Intelligence Models Via Perturbations",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2023-12-26",
+      "website": "",
+      "summary": "U.S.PatentApp.18/396,014 • FiledDecember26,2023 • ApplicationLink • JPMorganChase&Co."
+    },
+    {
+      "name": "Method and System for Forecasting Trading Behavior and Thematic Concepts",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2023-10-05",
+      "website": "",
+      "summary": "U.S.PatentApp.18/377,121 • FiledOctober5,2023 • ApplicationLink • JPMorganChase&Co."
+    },
+    {
+      "name": "Method and System for Forecasting Market Activity",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2023-10-05",
+      "website": "",
+      "summary": "U.S.PatentApp.18/377,116 • FiledOctober5,2023 • ApplicationLink • JPMorganChase&Co."
+    },
+    {
+      "name": "Method and System for Code Generation by Large Language Models",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "",
+      "website": "",
+      "summary": "U.S.PatentApp.18/205,719 • Prov.FiledMarch22,2023 ...• AllowedDecember3,2025 • ApplicationLink • JPMorganChase&Co."
+    },
+    {
+      "name": "Method and System for Generation of Insights from Regulatory Filings",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2023-01-31",
+      "website": "",
+      "summary": "U.S.PatentApp.18/103,807 • FiledJanuary31,2023 • ApplicationLink • JPMorganChase&Co."
+    },
+    {
+      "name": "Method and System for Automation of Due Diligence",
+      "publisher": "U.S. Patent Application",
+      "releaseDate": "2022-04-07",
+      "website": "",
+      "summary": "U.S.PatentApp.17/658,383 • FiledApril7,2022 • ApplicationLink • JPMorganChase&Co."
     }
   ],
   "presentations": [
-    {
-      "name": "Talk 1 on Relevant Topic in Your Field",
-      "event": "UC San Francisco, Department of Testing",
-      "date": "2012-03-01",
-      "location": "San Francisco, CA, USA",
-      "description": ""
-    },
-    {
-      "name": "Tutorial 1 on Relevant Topic in Your Field",
-      "event": "UC-Berkeley Institute for Testing Science",
-      "date": "2013-03-01",
-      "location": "Berkeley, CA, USA",
-      "description": ""
-    },
-    {
-      "name": "Talk 2 on Relevant Topic in Your Field",
-      "event": "London School of Testing",
-      "date": "2014-02-01",
-      "location": "London, UK",
-      "description": ""
-    },
-    {
-      "name": "Conference Proceeding talk 3 on Relevant Topic in Your Field",
-      "event": "Testing Institute of America 2014 Annual Conference",
-      "date": "2014-03-01",
-      "location": "Los Angeles, CA, USA",
-      "description": ""
-    }
   ],
   "teaching": [
-    {
-      "course": "Teaching experience 1",
-      "institution": "University 1, Department",
-      "date": "2014-01-01",
-      "role": "Undergraduate course",
-      "description": ""
-    },
-    {
-      "course": "Teaching experience 2",
-      "institution": "University 1, Department",
-      "date": "2015-01-01",
-      "role": "Workshop",
-      "description": ""
-    }
   ],
   "portfolio": [
-    {
-      "name": "Portfolio item number 1",
-      "category": "portfolio",
-      "date": "",
-      "url": "",
-      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
-    }
   ]
 }
