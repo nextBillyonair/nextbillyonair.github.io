@@ -41,7 +41,7 @@ const full = title ? `${title} | ${me.name}` : me.name;
     <main id="main"><slot /></main>
     <footer class="foot">
       <p>Want to talk about any of this? LinkedIn is the easiest place to reach me.</p>
-      <ul>{me.links.map(([t, u]) => <li><a href={u}>{t}</a></li>)}<li><a href="/feed.xml">Feed</a></li></ul>
+      <ul>{me.links.map(([t, u]) => <li><a href={u}>{t}</a></li>)}</ul>
     </footer>
     <script>import '../scripts/site.js';</script>
   </body>

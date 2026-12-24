@@ -5,6 +5,7 @@ import Base from '../layouts/Base.astro';
 import Demo from '../components/Demo.astro';
 import { getNews, getPapers } from '../lib/content.js';
 import News from '../components/News.astro';
+import PatentLink from '../components/PatentLink.astro';
 import { advisors } from '../data/me.js';
 import patents from '../data/patents.json';
 const papers = await getPapers();
@@ -59,7 +60,7 @@ const og = await getImage({ src: bill, width: 1200, format: 'jpeg' });
     </div>
     <div>
       <h2 id="patents">New patents</h2>
-      <ul class="list">{newPatents.map((p) => <li><a href={`/patents/#${p.path}`}>{p.short ?? p.title}</a><p>{p.summary}</p><p class="meta">{p.number.split(' (')[0]}</p></li>)}</ul>
+      <ul class="list">{newPatents.map((p) => <li><a href={`/patents/#${p.path}`}>{p.short ?? p.title}</a><p>{p.summary}</p><p class="meta"><span>{p.number.split(' (')[0]}</span> <PatentLink patent={p} /></p></li>)}</ul>
     </div>
     <div>
       <h2 id="awards">Awards and talks</h2>

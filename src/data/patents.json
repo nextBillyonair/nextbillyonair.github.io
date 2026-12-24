@@ -5,6 +5,7 @@
   "status": "granted",
   "date": "2026-08-25",
   "number": "U.S. Patent 12,718,608 (Filed 2024-05-16; Issued 2026-08-25)",
+  "google": "US12718608B2",
   "summary": "Combines vision and NLP models to extract graph-structured information from documents.",
   "short": "Vision-assisted graph extraction from documents"
  },
@@ -14,6 +15,7 @@
   "status": "granted",
   "date": "2026-06-23",
   "number": "U.S. Patent 12,664,165 (Filed 2024-08-27; Issued 2026-06-23)",
+  "google": "US12664165B2",
   "summary": "Aggregates structured information across diverse sources using multimodal extraction pipelines.",
   "short": "Information extraction and aggregation"
  },
@@ -23,6 +25,7 @@
   "status": "granted",
   "date": "2026-04-07",
   "number": "U.S. Patent 12,596,838 (Filed 2023-12-11; Issued 2026-04-07)",
+  "google": "US12596838B2",
   "summary": "Zero-data exposure TableQA algorithm where an external LLM returns reliable code to locally answer queries while keeping table contents private.",
   "short": "Table question answering that keeps data private"
  },
@@ -32,6 +35,7 @@
   "status": "granted",
   "date": "2026-03-24",
   "number": "U.S. Patent 12,585,439 (Filed 2023-06-05; Issued 2026-03-24)",
+  "google": "US12585439B2",
   "summary": "Translates natural language specs into validated, executable code with visual artifacts.",
   "short": "Code generation with language models"
  },
@@ -41,6 +45,7 @@
   "status": "granted",
   "date": "2025-10-14",
   "number": "U.S. Patent 12,443,662 (Filed 2024-06-14; Issued 2025-10-14)",
+  "google": "US12443662B1",
   "summary": "Builds flexible, insertion order-agnostic citation graphs for dynamic knowledge discovery and evolving temporal relationships."
  },
  {
@@ -49,6 +54,7 @@
   "status": "granted",
   "date": "2025-10-07",
   "number": "U.S. Patent 12,437,572 (Filed 2022-11-21; Issued 2025-10-07)",
+  "google": "US12437572B2",
   "summary": "Automates continuous deployment of an end-to-end RoBERTa pipeline for auto-parsing legal subpoenas into structured requests."
  },
  {
@@ -57,6 +63,7 @@
   "status": "granted",
   "date": "2025-08-26",
   "number": "U.S. Patent 12,399,691 (Filed 2023-08-24; Issued 2025-08-26)",
+  "google": "US12399691B2",
   "summary": "Automates workflow generation with LLMs using validated function chaining and dynamic context control, iteratively revised from feedback."
  },
  {
@@ -65,6 +72,7 @@
   "status": "granted",
   "date": "2025-05-13",
   "number": "U.S. Patent 12,298,970 (Filed 2023-07-03; Issued 2025-05-13)",
+  "google": "US12298970B2",
   "summary": "An NL-to-analytics compiler that turns tasks and corpora into executable code and runs it on structured datasets to answer domain questions with precision."
  },
  {
@@ -73,6 +81,7 @@
   "status": "applications",
   "date": "2024-08-15",
   "number": "U.S. Patent App. 18/806,279 (Filed 2024-08-15)",
+  "google": "US20260050807A1",
   "summary": "Encoder classifier predicts hallucination risk before LLM generation, enabling proactive query handling."
  },
  {
@@ -81,6 +90,7 @@
   "status": "allowed",
   "date": "2024-07-09",
   "number": "U.S. Patent App. 18/767,115 (Filed 2024-07-09; Allowed 2026)",
+  "google": "US20260017450A1",
   "summary": "Detects and extracts tabular structures from documents using automated table recognition."
  },
  {
@@ -89,6 +99,7 @@
   "status": "applications",
   "date": "2024-05-28",
   "number": "U.S. Patent App. 18/675,688 (Filed 2024-05-28)",
+  "google": "US20250370721A1",
   "summary": "Guardrail framework validates and constrains LLM code outputs for correctness and safety."
  },
  {
@@ -97,6 +108,7 @@
   "status": "applications",
   "date": "2024-04-09",
   "number": "U.S. Patent App. 18/630,641 (Filed 2024-04-09)",
+  "google": "US20250315684A1",
   "summary": "Ex-ante hallucination predictor: a Monte Carlo query-perturbation scheme that outputs the probability of hallucination before the LLM answers."
  },
  {
@@ -105,6 +117,7 @@
   "status": "applications",
   "date": "2023-12-26",
   "number": "U.S. Patent App. 18/396,014 (Filed 2023-12-26)",
+  "google": "US20250209276A1",
   "summary": "Automated perturbation harness to score model robustness via clustered response behaviors from model elicitations across lexical variants."
  },
  {
@@ -113,6 +126,7 @@
   "status": "applications",
   "date": "2023-10-05",
   "number": "U.S. Patent App. 18/377,116 (Filed 2023-10-05)",
+  "google": "US20250117815A1",
   "summary": "Trade forecasting of entity-specific derivative patterns from historical filings data."
  },
  {
@@ -121,6 +135,7 @@
   "status": "applications",
   "date": "2023-10-05",
   "number": "U.S. Patent App. 18/377,121 (Filed 2023-10-05)",
+  "google": "US20250117816A1",
   "summary": "Filings-to-knowledge-graph pipeline with ML forecasting entity-specific derivative trades and thematic exposure."
  },
  {
@@ -129,6 +144,7 @@
   "status": "applications",
   "date": "2023-01-31",
   "number": "U.S. Patent App. 18/103,807 (Filed 2023-01-31)",
+  "google": "US20240257149A1",
   "summary": "AI-driven ingestion pipeline to surface actionable, tradable signals from public regulatory filings."
  },
  {
@@ -137,6 +153,7 @@
   "status": "granted",
   "date": "2022-05-10",
   "number": "U.S. Patent 11,328,022 (Filed 2020-03-17; Issued 2022-05-10)",
+  "google": "US11328022B2",
   "summary": "Phrase-importance fusion ranker that aggregates per-term scores into a single phrase-weighted score, sorting items by relevance to a full multi-term query."
  },
  {
@@ -145,6 +162,7 @@
   "status": "applications",
   "date": "2022-04-07",
   "number": "U.S. Patent App. 17/658,383 (Filed 2022-04-07)",
+  "google": "US20230325852A1",
   "summary": "End-to-end KYC due diligence automation via client-aware question selection, source discovery, retrieval, and structured extraction."
  }
 ]

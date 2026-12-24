@@ -150,3 +150,5 @@ h1 span{white-space:nowrap}
 .prose p,.prose figcaption{overflow-wrap:anywhere}
 @media(max-width:600px){.hero .news li:nth-child(n+5){display:none}}
 @media(min-width:861px){.hero img{height:100%;max-height:none}}
+.meta .patent-link{display:inline-flex;align-items:center;gap:6px;min-height:32px;color:var(--ink);font-weight:600}
+.patent-link svg{flex:none}
