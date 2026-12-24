@@ -29,7 +29,7 @@ export const work = [
   { when: '2016', what: 'Research Intern, National Synchrotron Light Source II', where: 'Brookhaven National Laboratory' },
 ];
 
-// The shorter lists on the CV: [what, when and where].
+// The shorter lists on the CV: [what, when and where, link if there is one].
 export const more = {
   Awards: [
     ['Tinker Research Grant, $5,000', 'Thinking Machines Lab, 2026'],
@@ -37,7 +37,7 @@ export const more = {
     ['Prolific Inventor', 'JPMorgan Chase, 2024'],
     ['Best Poster Runner-Up, for FlowMind', 'ICAIF 2023'],
     ['Digital & Platform Services Quarterly Excellence Award', 'JPMorgan Chase, first quarter of 2023'],
-    ['AZBEES Gold Regional Award, for the women CEOs report', '2022'],
+    ['AZBEES Gold Regional Award, for the women CEOs report', '2022', 'https://azbeeawards.secure-platform.com/a/gallery/rounds/46/details/20698'],
     ['Inventor Badge', 'S&P Global, 2021'],
   ],
   Teaching: [

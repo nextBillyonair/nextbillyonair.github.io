@@ -14,7 +14,7 @@ const groups = [['Conference papers', 'Conference'], ['Workshops and abstracts',
       <section class="year"><h2>{name}</h2><ul class="list">{papers.filter((p) => p.data.kind === kind).map(({ data: p }) => (
       <li><a href={`/publication/${p.path}/`}>{p.title}</a><p>{p.venue}{p.award && `. ${p.award}`}</p></li>))}</ul></section>))}
     {Object.entries(more).map(([name, rows]) => (
-      <section class="year"><h2>{name}</h2><ul class="list">{rows.map(([what, note]) => (
-        <li><h3>{what}</h3><p>{note}</p></li>))}</ul></section>))}
+      <section class="year"><h2>{name}</h2><ul class="list">{rows.map(([what, note, url]) => (
+        <li><h3>{url ? <a href={url}>{what}</a> : what}</h3><p>{note}</p></li>))}</ul></section>))}
   </section>
 </Base>

@@ -23,6 +23,7 @@ const papers = defineCollection({
     link: z.url().optional(),                // the official, published version
     arxiv: z.string().regex(/^\d{4}\.\d{4,5}$/, { message: 'Use the arXiv number, in quotes: "2404.12535"' }).optional(),
     site: z.url().optional(),                // the project's own website
+    extra: z.array(z.object({ label: z.string(), url: z.url() })).optional(), // other buttons, such as a poster or an award page
     draft: z.boolean().default(false),       // true hides it from the built site
     summary: z.string(),
     abstract: z.string().optional(),         // the published abstract, word for word

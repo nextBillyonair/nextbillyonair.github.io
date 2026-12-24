@@ -19,7 +19,7 @@ const { Content } = await render(paper);
       <p class="lead">{p.summary}</p>
       <p>{p.authors.map((a, i) => <>{i > 0 && ', '}{a === 'William Watson' ? <b>{a}</b> : a}</>)}</p>
       <p class="meta"><span>{p.venue}</span>{p.award && <mark>{p.award}</mark>}</p>
-      {(p.link || p.arxiv || p.site) && <p class="actions">{p.link && <a class="button" href={p.link}>Read the paper</a>}{p.arxiv && <a class:list={['button', { line: p.link }]} href={arxivUrl(p.arxiv)}>arXiv</a>}{p.site && <a class="button line" href={p.site}>Visit the project site</a>}</p>}
+      {(p.link || p.arxiv || p.site || p.extra?.length) && <p class="actions">{p.link && <a class="button" href={p.link}>{p.kind === 'Report' ? 'Read the report' : 'Read the paper'}</a>}{p.arxiv && <a class:list={['button', { line: p.link }]} href={arxivUrl(p.arxiv)}>arXiv</a>}{p.site && <a class="button line" href={p.site}>Visit the project site</a>}{p.extra?.map((x) => <a class="button line" href={x.url}>{x.label}</a>)}</p>}
     </header>
     {p.demo && (
       <section class={`band ${p.color}`}>
