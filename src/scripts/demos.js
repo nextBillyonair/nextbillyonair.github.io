@@ -19,6 +19,14 @@ addEventListener('scrollend', settle);
 new ResizeObserver(settle).observe(document.body);
 hold();
 
+// Loads a demo once, however it was asked for.
+const loads = new WeakMap();
+export function load(box) {
+  near.unobserve(box);
+  if (!loads.has(box)) loads.set(box, start(box));
+  return loads.get(box);
+}
+
 async function start(box) {
   const name = box.dataset.demo;
   box.dataset.state = 'loading';
@@ -43,7 +51,7 @@ async function start(box) {
 }
 
 const near = new IntersectionObserver((entries) => {
-  for (const e of entries) if (e.isIntersecting) { near.unobserve(e.target); start(e.target); }
+  for (const e of entries) if (e.isIntersecting) load(e.target);
 }, { rootMargin: '250px' });
 
 const seen = new IntersectionObserver((entries) => {

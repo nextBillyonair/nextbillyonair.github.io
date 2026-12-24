@@ -1,0 +1,5 @@
+---
+// Holds back video posters until the panel around them opens (see site.js).
+const html = (await Astro.slots.render('default')).replaceAll(' poster=', ' data-poster=');
+---
+<Fragment set:html={html} />

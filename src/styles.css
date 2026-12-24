@@ -68,9 +68,9 @@ img{display:block;max-width:100%}
 .plain-band{padding:clamp(40px,5vw,72px) var(--gut)}
 .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px clamp(24px,5vw,72px)}
 .list{list-style:none;margin:20px 0 0;padding:0}
-.list li{padding:14px 0;border-top:1px solid var(--line)}
-.list a{font-size:19px;font-weight:600;line-height:1.25}
-.list p{margin:4px 0 0;max-width:68ch}
+.list li:not(:where(.demo *)){padding:14px 0;border-top:1px solid var(--line)}
+.list a:not(:where(.demo *)){font-size:19px;font-weight:600;line-height:1.25}
+.list p:not(:where(.demo *)){margin:4px 0 0;max-width:68ch}
 .meta{color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:15px}
 mark{background:var(--petal);color:#12100f;padding:1px 8px}mark.play{background:var(--yolk)}
 
@@ -159,11 +159,26 @@ h1 span{white-space:nowrap}
 /* On touch screens the buttons look just as slim, but the area you can tap is 44px tall. */
 @media(pointer:coarse){.tools{row-gap:14px;margin-bottom:7px}.tools .button::before{content:"";position:absolute;inset:-7px -4px}.list summary::before{content:"";position:absolute;inset:-7px -4px}}
 .tools .button:not(.line){background:var(--ink);color:var(--bg)}
-.list pre{margin:12px 0 0}
+.list>li>pre{margin:12px 0 0}
 .list summary{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:30px;margin:7px 0 5px;font-size:15px;font-weight:600;cursor:pointer;list-style:none}
 .list summary::-webkit-details-marker{display:none}.list summary:focus-visible{outline-offset:2px}
 .list summary::after{content:"";width:11px;height:11px;background:linear-gradient(currentColor 0 0) center/11px 2px no-repeat,linear-gradient(currentColor 0 0) center/2px 11px no-repeat;transition:transform .3s ease,background-size .3s ease}
 .list details[open]:not(.closing) summary::after{transform:rotate(180deg);background-size:11px 2px,2px 0}
 .list summary:hover{text-decoration:underline;text-decoration-thickness:3px}
-.fold{overflow:hidden}
+.fold{overflow:hidden;overflow:clip}
 .list blockquote{margin:2px 0 8px;padding:14px 18px;max-width:72ch;background:color-mix(in srgb,var(--petal) 22%,var(--bg));border-left:3px solid var(--petal);border-radius:0 8px 8px 0;font:15.5px/1.6 var(--serif);overflow-wrap:anywhere}
+
+/* The game and write-up inside a paper's row. */
+.list details.explore{background:none;color:inherit}
+.list .explore summary{margin:12px 0 0}.list .explore+details summary{margin-top:7px}
+.list .explore:not(.words-only) summary{min-height:38px;padding:0 14px;background:var(--tint);font-size:16px}
+.explore summary svg{flex:none}
+.panel{margin:0 0 8px;padding:18px;background:var(--tint,color-mix(in srgb,var(--yolk) 14%,var(--bg)));border-radius:0 8px 8px 8px}
+.words-only .panel{margin-top:5px;max-width:720px}
+.panel h3{font:700 clamp(22px,2.6vw,30px)/1.15 var(--sans);margin:0}
+.panel>p{font-size:17px}.panel .demo{margin:16px 0 0}
+.story{max-width:700px;font:16px/1.6 var(--serif);overflow-wrap:anywhere}
+.demo+.story{margin-top:26px}
+.story h4{margin:24px 0 0;font:700 19px/1.2 var(--sans)}.story h4:first-child{margin-top:0}
+.list .story p{margin:8px 0 0}.list .story a{font-size:inherit}.story .bars,.story .film{margin:18px 0 0}.story .words{margin:12px 0 0}
+@media(max-width:860px){.explore:not(.words-only) .fold{margin-inline:calc(var(--gut)*-1)}.explore:not(.words-only) .panel{padding:18px var(--gut);border-radius:0}.panel .demo{margin-inline:calc(var(--gut)*-1 + 8px)}}

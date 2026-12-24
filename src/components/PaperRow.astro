@@ -1,7 +1,16 @@
 ---
+import { render } from 'astro:content';
+import Demo from './Demo.astro';
+import Bars from './Bars.astro';
+import Words from './Words.astro';
+import LazyPoster from './LazyPoster.astro';
+import H4 from './H4.astro';
 import { arxivUrl, bibtex } from '../lib/content.js';
 const { paper } = Astro.props;
 const p = paper.data;
+// The write-up from the paper's own page, for the papers that have one.
+const { Content } = await render(paper);
+const story = paper.body?.trim();
 const name = p.short ?? p.title;
 const read = p.kind === 'Report' ? 'Report' : 'Paper';
 // "See the award" becomes "Award" in the list.
@@ -10,11 +19,11 @@ const extra = (p.extra ?? []).map(({ label, url }) => {
   return { url, word: word[0].toUpperCase() + word.slice(1) };
 });
 ---
-<li data-topics={p.topics.join('|')} data-play={p.demo ? '' : undefined}>
+<li class={p.demo && 'soft'} data-topics={p.topics.join('|')} data-play={p.demo ? '' : undefined}>
   <a id={`t-${p.path}`} href={`/publication/${p.path}/`}>{p.title}</a>
   <p class="by">{p.authors.map((a, i) => <>{i > 0 && ', '}{a === 'William Watson' ? <b>{a}</b> : a}</>)}</p>
   <p>{p.summary}</p>
-  <p class="meta"><span>{p.venue}</span>{p.award && <mark>{p.award}</mark>}{p.demo && <mark class="play">Interactive</mark>}</p>
+  <p class="meta"><span>{p.venue}</span>{p.award && <mark>{p.award}</mark>}</p>
   <div class="tools">
     {p.link && <a class="button" href={p.link} aria-label={`${read}: ${name}`}>{read}</a>}
     {p.arxiv && <a class:list={['button', { line: p.link }]} href={arxivUrl(p.arxiv)} aria-label={`arXiv: ${name}`}>arXiv</a>}
@@ -23,5 +32,12 @@ const extra = (p.extra ?? []).map(({ label, url }) => {
     {p.kind !== 'In progress' && <button type="button" class="button line" data-copy={`bib-${p.path}`} aria-describedby={`t-${p.path}`}>Cite</button>}
   </div>
   {p.kind !== 'In progress' && <pre id={`bib-${p.path}`} tabindex="0" hidden><code>{bibtex(paper)}</code></pre>}
+  {story && <details class:list={['explore', p.demo ? p.color : 'words-only']}>
+    <summary aria-describedby={`t-${p.path}`}>{p.demo ? <><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 0 11 6 2 12Z" fill="currentColor" /></svg>Explore this paper</> : 'What we found'}</summary>
+    <div class="fold"><div class="panel">
+      {p.demo && <><h3>{p.hook}</h3><p>{p.invite}</p><Demo name={p.demo} /></>}
+      <div class="story"><LazyPoster><Content components={{ Demo, Bars, Words, h2: H4 }} /></LazyPoster></div>
+    </div></div>
+  </details>}
   {p.abstract && <details><summary aria-describedby={`t-${p.path}`}>Abstract</summary><div class="fold"><blockquote>{p.abstract}</blockquote></div></details>}
 </li>
