@@ -1,5 +1,7 @@
 # Bill Watson's website
 
+**[Visit the site: nextbillyonair.github.io](https://nextbillyonair.github.io/)**
+
     npm install
     npm run dev      # see it at localhost:4321
     npm run build    # check everything and write dist/
