@@ -1,0 +1,35 @@
+.bandit{display:grid;gap:18px}
+.bandit [hidden]{display:none}
+.score{display:flex;flex-wrap:wrap;gap:6px 32px}
+.score p{margin:0;display:flex;align-items:center;gap:10px}
+.score p b:first-child{min-width:54px}
+.dots{display:flex;gap:4px}
+.dots i{width:13px;height:13px;border-radius:50%;border:2px solid #12100f}
+.dots .hit{background:#12100f}
+.dots .miss{background:linear-gradient(135deg,transparent 42%,#12100f 42% 58%,transparent 58%)}
+.screen{background:#12100f;color:#fff;padding:20px;min-height:196px;display:flex;flex-direction:column;gap:8px;justify-content:center}
+.screen p{margin:0}
+.screen .q{font-size:clamp(20px,2.6vw,26px);line-height:1.25;font-weight:600;text-wrap:balance}
+.screen .kind,.screen .hint{color:#f2b8a6;font-size:15px}
+.verdict{font-weight:700}
+.verdict.hit{color:#ffd23a}.verdict.miss{color:#ff9c86}
+.levers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.levers button{background:none;border:0;padding:0 0 6px;color:inherit;font:inherit;font-size:15px;line-height:1.15;font-weight:600;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px}
+.levers button>i{position:relative;width:100%;max-width:92px;height:112px;background:linear-gradient(#c93a2b,#c93a2b) 50% 100%/100% 18px no-repeat,linear-gradient(#12100f,#12100f) 50% 60%/10px 84px no-repeat}
+.levers b{position:absolute;left:50%;top:0;width:42px;height:42px;margin-left:-21px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff3b8 0 12%,#ffd23a 13% 60%,#e0a800 100%);transition:transform .28s cubic-bezier(.5,0,.3,1.5)}
+.levers button:hover:enabled b{transform:translateY(6px)}
+.levers .down b{transform:translateY(54px)}
+.levers .its span::after{content:"bandit";display:block;font-weight:400;font-size:13px}
+.levers button:disabled{cursor:default}
+.next{min-height:48px}
+.race h3{margin:0 0 10px;font-size:19px}
+.race .rows{margin-bottom:26px}
+.grid{display:grid;grid-template-columns:minmax(58px,1.2fr) repeat(5,minmax(0,1fr));gap:4px;font-size:13px;line-height:1.15}
+.grid .col{align-self:end;text-align:center}
+.grid .row{align-self:center;font-weight:600;font-size:14px}
+.grid i{height:34px;background:color-mix(in srgb,#c93a2b calc(var(--v)*100%),#f7e6e0)}
+.grid .top{outline:3px solid #12100f;outline-offset:-3px}
+.sum{margin:18px 0 0;max-width:62ch}
+.means{margin:0;display:grid;gap:6px;font-size:15px;line-height:1.35;border-top:1px solid #12100f33;padding-top:14px}
+.means div{display:grid;grid-template-columns:104px 1fr;gap:12px}
+.means dt{font-weight:700}.means dd{margin:0}

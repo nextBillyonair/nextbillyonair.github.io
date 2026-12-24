@@ -1,0 +1,7 @@
+---
+// Keeps the old one-page-per-patent links working.
+import patents from '../../data/patents.json';
+export const getStaticPaths = () => patents.map((p) => ({ params: { path: p.path }, props: p }));
+const { path, title } = Astro.props;
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8" /><title>{title}</title><meta name="robots" content="noindex" /><meta http-equiv="refresh" content={`0;url=/patents/#${path}`} /></head><body><a href={`/patents/#${path}`}>{title}</a></body></html>

@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import patents from '../../data/patents.json';
+const groups = [['granted', 'Granted'], ['allowed', 'Allowed'], ['applications', 'Applications']];
+---
+<Base title="Patents">
+  <section class="page wide"><h1>Patents</h1>
+    {groups.map(([key, name]) => (
+      <section class="year"><h2>{name}</h2>
+        <ul class="list">{patents.filter((p) => p.status === key).map((p) => (
+          <li id={p.path}><h3>{p.title}</h3><p>{p.summary}</p><p class="meta">{p.number}</p></li>))}</ul>
+      </section>))}
+  </section>
+</Base>

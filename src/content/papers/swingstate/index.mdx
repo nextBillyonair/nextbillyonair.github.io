@@ -1,0 +1,55 @@
+---
+title: "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"
+short: "SwingState"
+path: swingstate
+authors: ["William Watson", "Nicole Cho", "Chip Huyen", "Brian Jabarian", "Niloofar Mireshghallah"]
+venue: "arXiv preprint"
+year: 2026
+kind: Preprint
+topics: ["Agents"]
+arxiv: "2612.17741"
+site: https://swingstatebench.com/
+summary: "Seven AI models forecast 506 races in the 2026 U.S. midterms, and we studied how they searched, changed their minds and decided when to stop."
+abstract: "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, prediction market quotes, and subsequent forecasts. We then replay selected decision points to understand how counterfactual information influences agentic behavior. Polymarket's prices achieve a lower average Brier loss (lower is better) than every agent across the five weeks, even after agents see its prices. Moreover, we learn that agents frequently fail to construct concrete search plans and execute on them–and cannot always calibrate their forecasts with new information. Interestingly, we find that agents prematurely choose to stop researching, hastily arriving at a decision. Yet requiring them to search one more time reduces their Brier loss by 0.92 points. Finally, agents exhibit large heterogeneity: Claude Opus 5.5 forecasts best but searches poorly, and pairing GPT-6 Luna's search with Opus's reading achieved a lower Brier loss than any model working alone on hard races. Although frontier AI agents fall short of collective human intelligence in forecasting electoral behavior, understanding their decisions offers an opportunity to improve them. As such, we release 121,236 forecasts and 23,465 search records at https://www.swingstatebench.com."
+demo: "forecast"
+hook: "Can you out‑forecast seven AI agents?"
+invite: "These are real races from the 2026 midterms. Read what was known, pick a winner and say how sure you are. Then see how a human does against seven AI agents and a prediction market."
+color: "plum"
+featured: 1
+---
+
+## What the game shows
+
+Forecasting is partly knowing when to stop looking. Each race gives you an early clue, and you can make your call or look for more. The models faced the same choice.
+
+The races, forecasts, market prices and results are real, and come from the paper’s [public data](https://github.com/nextBillyonair/SwingState). The clues are short summaries of evidence the models cited. The models saw ten search results per search, so they had more to read than you do.
+
+## How it works
+
+Each week from October 6 to Election Day, seven models forecast 506 House, Senate and governor races. Each gave one forecast before searching the web, one after, and one more once it had seen the prediction market’s price.
+
+<figure class="film">
+  <video controls loop muted playsinline preload="none" poster="/swingstate/poster.jpg" width="1600" height="900" src="/swingstate/swingstate.mp4" aria-label="Animation of seven models forecasting every House, Senate and governor race each week from October 6, ending on the election results."></video>
+  <figcaption>All 506 races from October 6 to the results, in 15 seconds.</figcaption>
+</figure>
+
+## What we found
+
+<Bars
+  caption="Average error on all 506 races, after searching (Brier loss × 100, lower is better)"
+  max={5.5}
+  rows={[
+    ["Polymarket", 3.51, true],
+    ["Claude Opus 5.5", 4.37],
+    ["GPT-6.1 Sol", 4.42],
+    ["Claude Sonnet 5.5", 4.44],
+    ["GPT-6 Luna", 4.51],
+    ["Gemini 3.1 Pro", 4.63],
+    ["Claude Haiku 5.5", 4.81],
+    ["Gemini 3.8 Flash", 5.03],
+  ]}
+/>
+
+The market beat every model. A model’s first search helped a lot, cutting its error by 2.62 points on average. The models also tended to stop too early: when one was ready to stop, making it search once more cut its error by another 0.91 points.
+
+These numbers use race results as of December 13, 2026, so they differ slightly from the first arXiv version.

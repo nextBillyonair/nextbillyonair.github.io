@@ -1,0 +1,150 @@
+[
+ {
+  "path": "system-and-method-for-vision-assisted-approach-for-graph-structured-extraction-in-various-types-of-documents",
+  "title": "System and Method for Vision-Assisted Approach for Graph Structure Extraction in Various Types of Documents",
+  "status": "granted",
+  "date": "2026-08-25",
+  "number": "U.S. Patent 12,718,608 (Filed 2024-05-16; Issued 2026-08-25)",
+  "summary": "Combines vision and NLP models to extract graph-structured information from documents.",
+  "short": "Vision-assisted graph extraction from documents"
+ },
+ {
+  "path": "method-and-system-for-information-extraction-and-aggregation",
+  "title": "Method and System for Information Extraction and Aggregation",
+  "status": "granted",
+  "date": "2026-06-23",
+  "number": "U.S. Patent 12,664,165 (Filed 2024-08-27; Issued 2026-06-23)",
+  "summary": "Aggregates structured information across diverse sources using multimodal extraction pipelines.",
+  "short": "Information extraction and aggregation"
+ },
+ {
+  "path": "method-and-system-for-performing-table-question-answering-tasks-while-preserving-data-privacy",
+  "title": "Method and System for Performing Table Question-Answering Tasks While Preserving Data Security",
+  "status": "granted",
+  "date": "2026-04-07",
+  "number": "U.S. Patent 12,596,838 (Filed 2023-12-11; Issued 2026-04-07)",
+  "summary": "Zero-data exposure TableQA algorithm where an external LLM returns reliable code to locally answer queries while keeping table contents private.",
+  "short": "Table question answering that keeps data private"
+ },
+ {
+  "path": "method-and-system-for-code-generation-by-large-language-models",
+  "title": "Method and System for Code Generation by Large Language Models",
+  "status": "granted",
+  "date": "2026-03-24",
+  "number": "U.S. Patent 12,585,439 (Filed 2023-06-05; Issued 2026-03-24)",
+  "summary": "Translates natural language specs into validated, executable code with visual artifacts.",
+  "short": "Code generation with language models"
+ },
+ {
+  "path": "system-and-method-for-generating-order-agnostic-dynamic-citation-network",
+  "title": "System and Method for Generating Order Agnostic Dynamic Citation Network",
+  "status": "granted",
+  "date": "2025-10-14",
+  "number": "U.S. Patent 12,443,662 (Filed 2024-06-14; Issued 2025-10-14)",
+  "summary": "Builds flexible, insertion order-agnostic citation graphs for dynamic knowledge discovery and evolving temporal relationships."
+ },
+ {
+  "path": "method-and-system-for-automated-processing-and-continuous-deployment-of-subpoena-extraction-model",
+  "title": "Method and System for Automated Processing and Continuous Deployment of Subpoena Extraction Model",
+  "status": "granted",
+  "date": "2025-10-07",
+  "number": "U.S. Patent 12,437,572 (Filed 2022-11-21; Issued 2025-10-07)",
+  "summary": "Automates continuous deployment of an end-to-end RoBERTa pipeline for auto-parsing legal subpoenas into structured requests."
+ },
+ {
+  "path": "method-and-system-for-automatic-workflow-generation-by-large-language-models",
+  "title": "Method and System for Automatic Workflow Generation by Large Language Models",
+  "status": "granted",
+  "date": "2025-08-26",
+  "number": "U.S. Patent 12,399,691 (Filed 2023-08-24; Issued 2025-08-26)",
+  "summary": "Automates workflow generation with LLMs using validated function chaining and dynamic context control, iteratively revised from feedback."
+ },
+ {
+  "path": "method-and-system-for-analyzing-natural-language-data-by-using-domain-specific-language-models",
+  "title": "Method and System for Analyzing Natural Language Data by Using Domain-Specific Language Models",
+  "status": "granted",
+  "date": "2025-05-13",
+  "number": "U.S. Patent 12,298,970 (Filed 2023-07-03; Issued 2025-05-13)",
+  "summary": "An NL-to-analytics compiler that turns tasks and corpora into executable code and runs it on structured datasets to answer domain questions with precision."
+ },
+ {
+  "path": "method-and-system-of-training-an-encoder-classifier-model-in-predicting-hallucination-before-generation-of-a-query",
+  "title": "Method & System of Training an Encoder Classifier Model in Predicting Hallucination of a Machine Learning Model before Generation of a Query",
+  "status": "applications",
+  "date": "2024-08-15",
+  "number": "U.S. Patent App. 18/806,279 (Filed 2024-08-15)",
+  "summary": "Encoder classifier predicts hallucination risk before LLM generation, enabling proactive query handling."
+ },
+ {
+  "path": "system-and-method-for-automatic-table-identification-and-extraction-in-documents",
+  "title": "System and Method for Automatic Table Identification and Extraction in Documents",
+  "status": "allowed",
+  "date": "2024-07-09",
+  "number": "U.S. Patent App. 18/767,115 (Filed 2024-07-09; Allowed 2026)",
+  "summary": "Detects and extracts tabular structures from documents using automated table recognition."
+ },
+ {
+  "path": "method-and-system-for-improving-code-generation-quality-of-large-language-model-through-code-guardrails",
+  "title": "Method and System for Improving Code Generation Quality of Large Language Model Through Code Guardrails",
+  "status": "applications",
+  "date": "2024-05-28",
+  "number": "U.S. Patent App. 18/675,688 (Filed 2024-05-28)",
+  "summary": "Guardrail framework validates and constrains LLM code outputs for correctness and safety."
+ },
+ {
+  "path": "system-and-method-for-implementing-a-model-that-predicts-the-probability-of-hallucination-for-any-query-imposed-to-an-llm",
+  "title": "System and Method for Implementing a Model That Predicts the Probability of Hallucination For Any Query Imposed to an LLM",
+  "status": "applications",
+  "date": "2024-04-09",
+  "number": "U.S. Patent App. 18/630,641 (Filed 2024-04-09)",
+  "summary": "Ex-ante hallucination predictor: a Monte Carlo query-perturbation scheme that outputs the probability of hallucination before the LLM answers."
+ },
+ {
+  "path": "method-and-system-for-evaluating-artificial-intelligence-models-via-perturbations",
+  "title": "Method and System for Evaluating Artificial Intelligence Models Via Perturbations",
+  "status": "applications",
+  "date": "2023-12-26",
+  "number": "U.S. Patent App. 18/396,014 (Filed 2023-12-26)",
+  "summary": "Automated perturbation harness to score model robustness via clustered response behaviors from model elicitations across lexical variants."
+ },
+ {
+  "path": "method-and-system-for-forecasting-market-activity",
+  "title": "Method and System for Forecasting Market Activity",
+  "status": "applications",
+  "date": "2023-10-05",
+  "number": "U.S. Patent App. 18/377,116 (Filed 2023-10-05)",
+  "summary": "Trade forecasting of entity-specific derivative patterns from historical filings data."
+ },
+ {
+  "path": "method-and-system-for-forecasting-trading-behavior-and-thematic-concepts",
+  "title": "Method and System for Forecasting Trading Behavior and Thematic Concepts",
+  "status": "applications",
+  "date": "2023-10-05",
+  "number": "U.S. Patent App. 18/377,121 (Filed 2023-10-05)",
+  "summary": "Filings-to-knowledge-graph pipeline with ML forecasting entity-specific derivative trades and thematic exposure."
+ },
+ {
+  "path": "method-and-system-for-generation-of-insights-from-regulatory-filings",
+  "title": "Method and System for Generation of Insights from Regulatory Filings",
+  "status": "applications",
+  "date": "2023-01-31",
+  "number": "U.S. Patent App. 18/103,807 (Filed 2023-01-31)",
+  "summary": "AI-driven ingestion pipeline to surface actionable, tradable signals from public regulatory filings."
+ },
+ {
+  "path": "system-for-document-ranking-by-phrase-importance",
+  "title": "System for Document Ranking by Phrase Importance",
+  "status": "granted",
+  "date": "2022-05-10",
+  "number": "U.S. Patent 11,328,022 (Filed 2020-03-17; Issued 2022-05-10)",
+  "summary": "Phrase-importance fusion ranker that aggregates per-term scores into a single phrase-weighted score, sorting items by relevance to a full multi-term query."
+ },
+ {
+  "path": "method-and-system-for-automation-of-due-diligence",
+  "title": "Method and System for Automation of Due Diligence",
+  "status": "applications",
+  "date": "2022-04-07",
+  "number": "U.S. Patent App. 17/658,383 (Filed 2022-04-07)",
+  "summary": "End-to-end KYC due diligence automation via client-aware question selection, source discovery, retrieval, and structured extraction."
+ }
+]

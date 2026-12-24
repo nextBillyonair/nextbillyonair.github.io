@@ -1,0 +1,42 @@
+---
+title: "Is There No Such Thing as a Bad Question? H4R: HalluciBot For Ratiocination, Rewriting, Ranking, and Routing"
+short: "HalluciBot"
+path: 2024-04-01-hallucibot-h4r
+authors: ["William Watson", "Nicole Cho", "Nishan Srishankar"]
+venue: "AAAI 2025"
+year: 2025
+kind: Conference
+topics: ["Hallucination"]
+award: "Oral, top 4% of submissions"
+link: https://ojs.aaai.org/index.php/AAAI/article/view/34736
+arxiv: "2404.12535"
+summary: "A small classifier reads a question and predicts the risk of a hallucination before any model answers it."
+abstract: "Hallucination continues to be one of the most critical challenges in the institutional adoption journey of Large Language Models (LLMs). While prior studies have primarily focused on the post-generation analysis and refinement of outputs, this paper centers on the effectiveness of queries in eliciting accurate responses from LLMs. We present HalluciBot, a model that estimates the query's propensity to hallucinate before generation, without invoking any LLMs during inference. HalluciBot can serve as a proxy reward model for query rewriting, offering a general framework to estimate query quality based on accuracy and consensus. In essence, HalluciBot investigates how poorly constructed queries can lead to erroneous outputs - moreover, by employing query rewriting guided by HalluciBot's empirical estimates, we demonstrate that 95.7% output accuracy can be achieved for Multiple Choice questions. The training procedure for HalluciBot consists of perturbing 369,837 queries n times, employing n+1 independent LLM agents, sampling an output from each query, conducting a Multi-Agent Monte Carlo simulation on the sampled outputs, and training an encoder classifier. The idea of perturbation is the outcome of our ablation studies that measures the increase in output diversity (+12.5 agreement spread) by perturbing a query in lexically different but semantically similar ways. Therefore, HalluciBot paves the way to ratiocinate (76.0% test F1 score, 46.6% in saved computation on hallucinatory queries), rewrite (+30.2% positive class transition from hallucinatory to non-hallucinatory), rank (+50.6% positive class transition from hallucinatory to non-hallucinatory), and route queries to effective pipelines."
+demo: "six-ways"
+hook: "How many models will get it wrong?"
+invite: "Here is one question worded six ways, with each version sent to a separate model. Place your bet, then turn over the answers."
+color: "yolk"
+featured: 4
+---
+
+## What the game shows
+
+A single wrong answer says little about a question, because the model may have been unlucky. So we asked each question six ways. One model reworded the original five times, then six independent models each answered one version. The share of wrong answers is our estimate of how risky the question is.
+
+The first question comes from the paper. I wrote the other two questions, all of the rewordings and all of the answers for this page.
+
+## What we found
+
+We repeated this for 369,837 questions, which took more than 2.2 million answers. Then we trained a small classifier, HalluciBot, to predict the risk from the question alone. It never has to call a language model, so the check is cheap enough to run on every question.
+
+<Bars
+  caption="HalluciBot on questions it had not seen"
+  unit="%"
+  rows={[
+    ['Risky questions it caught (recall)', 82.6, true],
+    ['F1 score', 76.0],
+    ['Accuracy', 69.5],
+  ]}
+/>
+
+With a risk score in hand, you can send safe questions straight through, reword the risky ones, or pick the best of several wordings. Skipping the safe questions saved rewriting calls on 46.6% of the test set.

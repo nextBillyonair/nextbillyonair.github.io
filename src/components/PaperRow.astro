@@ -1,0 +1,11 @@
+---
+import { arxivUrl } from '../lib/content.js';
+const { paper: { data: p } } = Astro.props;
+---
+<li data-topics={p.topics.join('|')} data-play={p.demo ? '' : undefined} data-abstract={p.abstract}>
+  <a href={`/publication/${p.path}/`}>{p.title}</a>
+  <p class="by">{p.authors.map((a, i) => <>{i > 0 && ', '}{a === 'William Watson' ? <b>{a}</b> : a}</>)}</p>
+  <p>{p.summary}</p>
+  <p class="meta"><span>{p.venue}</span>{p.award && <mark>{p.award}</mark>}{p.demo && <mark class="play">Interactive</mark>}
+    {p.link && <a href={p.link} aria-label={`Paper: ${p.short ?? p.title}`}>Paper</a>}{p.arxiv && <a href={arxivUrl(p.arxiv)} aria-label={`arXiv: ${p.short ?? p.title}`}>arXiv</a>}</p>
+</li>

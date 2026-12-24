@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import News from '../components/News.astro';
+import { getNews } from '../lib/content.js';
+const news = await getNews();
+const years = [...new Set(news.map((n) => n.date.slice(0, 4)))];
+---
+<Base title="What’s new" description="The latest papers, talks and other news from Bill Watson.">
+  <section class="page wide"><h1>What’s new</h1>
+    {years.map((y) => (
+      <section class="year"><h2>{y}</h2><News items={news.filter((n) => n.date.startsWith(y))} /></section>))}
+  </section>
+</Base>

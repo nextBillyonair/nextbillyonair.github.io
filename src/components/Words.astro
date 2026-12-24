@@ -1,0 +1,8 @@
+---
+const { rows } = Astro.props;
+---
+<dl class="words">
+  {rows.map(([lang, word, means, parts]) => (
+    <div><dt>{word}</dt><dd><b>{lang}</b> for {means}</dd><dd>{parts}</dd></div>
+  ))}
+</dl>

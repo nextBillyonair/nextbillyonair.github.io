@@ -1,0 +1,12 @@
+---
+const { caption, rows, unit = '', max = 100 } = Astro.props;
+---
+<figure class="bars">
+  <figcaption>{caption}</figcaption>
+  {rows.map(([label, value, main]) => (
+    <div class:list={['bar', { main }]}>
+      <span>{label}</span><b>{value}{unit}</b>
+      <i style={`width:${(100 * value) / max}%`}></i>
+    </div>
+  ))}
+</figure>

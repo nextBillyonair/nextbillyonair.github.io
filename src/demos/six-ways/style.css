@@ -1,0 +1,17 @@
+.six{display:grid;gap:18px}
+.six p{margin:0}
+.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px}
+.cards li{background:#fff0b8;padding:14px;min-height:112px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:background .25s,color .25s}
+.cards li p:first-child{font-weight:600;line-height:1.3}
+.cards .ans{min-height:24px}
+.cards .right{background:#234a31;color:#fff}
+.cards .wrong{background:#c93a2b;color:#fff}
+.bet{display:grid;gap:10px}
+.bet p{font-weight:600}
+.bet div{display:grid;grid-template-columns:repeat(7,minmax(0,64px));gap:6px}
+.bet button{height:52px;border:3px solid #12100f;background:#fff;color:#12100f;font-family:inherit;font-weight:700;font-size:20px;cursor:pointer}
+.bet button:hover:enabled,.bet .mine{background:#12100f;color:#fff}
+.bet button:disabled{cursor:default}
+.bet button:disabled:not(.mine){opacity:.35}
+.result{display:grid;gap:10px;justify-items:start;max-width:62ch}
+.result .big{font-size:34px;font-weight:700;line-height:1}

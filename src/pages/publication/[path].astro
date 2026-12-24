@@ -1,0 +1,41 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Demo from '../../components/Demo.astro';
+import Bars from '../../components/Bars.astro';
+import Words from '../../components/Words.astro';
+import { getPapers, bibtex, arxivUrl } from '../../lib/content.js';
+export async function getStaticPaths() {
+  return (await getPapers()).map((paper) => ({ params: { path: paper.data.path }, props: { paper } }));
+}
+const { paper } = Astro.props;
+const p = paper.data;
+const { Content } = await render(paper);
+---
+<Base title={p.short ?? p.title} description={p.summary}>
+  <article class="soft">
+    <header class={`page paper-head ${p.color}`}>
+      <h1>{p.title}</h1>
+      <p class="lead">{p.summary}</p>
+      <p>{p.authors.map((a, i) => <>{i > 0 && ', '}{a === 'William Watson' ? <b>{a}</b> : a}</>)}</p>
+      <p class="meta"><span>{p.venue}</span>{p.award && <mark>{p.award}</mark>}</p>
+      {(p.link || p.arxiv || p.site) && <p class="actions">{p.link && <a class="button" href={p.link}>Read the paper</a>}{p.arxiv && <a class:list={['button', { line: p.link }]} href={arxivUrl(p.arxiv)}>arXiv</a>}{p.site && <a class="button line" href={p.site}>Visit the project site</a>}</p>}
+    </header>
+    {p.demo && (
+      <section class={`band ${p.color}`}>
+        <div class="pitch"><h2>{p.hook}</h2><p>{p.invite}</p></div>
+        <Demo name={p.demo} />
+      </section>
+    )}
+    <div class="page prose">
+      <Content components={{ Demo, Bars, Words }} />
+      {p.abstract && <><h2>Abstract</h2><p>{p.abstract}</p></>}
+      {p.kind !== 'In progress' && <>
+        <h2>Cite this</h2>
+        <pre id="bib" tabindex="0"><code>{bibtex(paper)}</code></pre>
+        <button type="button" data-copy="bib">Copy BibTeX</button>
+      </>}
+      <p><a href="/publications/">All papers</a></p>
+    </div>
+  </article>
+</Base>

@@ -1,0 +1,6 @@
+---
+import { newsDate } from '../lib/content.js';
+const { items } = Astro.props;
+---
+<ol class="news-list">{items.map((n) => (
+  <li><time datetime={n.date}>{newsDate(n.date)}</time><p>{n.link ? <a href={n.link}>{n.text}</a> : n.text}</p></li>))}</ol>

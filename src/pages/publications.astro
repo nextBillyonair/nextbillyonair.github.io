@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import PaperRow from '../components/PaperRow.astro';
+import { getPapers } from '../lib/content.js';
+const papers = await getPapers();
+const topics = [...new Set(papers.flatMap((p) => p.data.topics))].sort();
+const years = [...new Set(papers.map((p) => p.data.year))];
+---
+<Base title="Papers">
+  <section class="page wide">
+    <h1>Papers</h1>
+    <form id="filters">
+      <label for="q">Search</label>
+      <input id="q" name="q" type="search" placeholder="Title, topic or venue" autocomplete="off" />
+      <fieldset>
+        <legend>Topic</legend>
+        {[['', 'All'], ['play', 'Interactive'], ...topics.map((t) => [t, t])].map(([v, t], i) => (
+          <label><input type="radio" name="topic" id={`t${i}`} value={v} checked={i === 0} /><span>{t}</span></label>
+        ))}
+      </fieldset>
+    </form>
+    <p id="count" aria-live="polite">{papers.length} papers</p>
+    {years.map((y) => (
+      <section class="year" data-year>
+        <h2>{y}</h2>
+        <ul class="list">{papers.filter((p) => p.data.year === y).map((paper) => <PaperRow {paper} />)}</ul>
+      </section>
+    ))}
+  </section>
+</Base>

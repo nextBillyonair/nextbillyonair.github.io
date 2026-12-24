@@ -1,0 +1,45 @@
+---
+title: "Modeling Color Terminology Across Thousands of Languages"
+short: "Color terms"
+path: 2019-10-01-modeling-color-terminology
+authors: ["Arya D. McCarthy", "Winston Wu", "Aaron Mueller", "William Watson", "David Yarowsky"]
+venue: "EMNLP-IJCNLP 2019"
+year: 2019
+kind: Conference
+topics: ["Language"]
+link: https://aclanthology.org/D19-1229/
+arxiv: "1910.01531"
+summary: "We tested long-standing theories about basic color words against data from 2,491 languages and dialects."
+abstract: "There is an extensive history of scholarship into what constitutes a \"basic\" color term, as well as a broadly attested acquisition sequence of basic color terms across many languages, as articulated in the seminal work of Berlin and Kay (1969). This paper employs a set of diverse measures on massively cross-linguistic data to operationalize and critique the Berlin and Kay color term hypotheses. Collectively, the 14 empirically-grounded computational linguistic metrics we design—as well as their aggregation—correlate strongly with both the Berlin and Kay basic/secondary color term partition (gamma=0.96) and their hypothesized universal acquisition sequence. The measures and result provide further empirical evidence from computational linguistics in support of their claims, as well as additional nuance: they suggest treating the partition as a spectrum instead of a dichotomy."
+demo: "color-words"
+hook: "How many color words do you need?"
+invite: "Some languages manage with two or three basic color words. English has eleven. Drag the slider and see every shade find its nearest name."
+color: "petal"
+featured: 5
+---
+
+## What the slider shows
+
+In 1969, Brent Berlin and Paul Kay proposed that languages add basic color words in a rough order: black and white, then red, then green and yellow, then blue, then brown, and finally purple, pink, orange and grey.
+
+The slider follows that order and gives each shade the name of the closest color still available. Real languages draw their boundaries in messier ways. A two-word language, for example, usually groups warm colors with white and cool colors with black.
+
+## What we found
+
+We tested Berlin and Kay’s rules for what counts as a basic color word, using dictionaries and survey data for 2,491 languages and dialects. No single rule separates basic words from the rest. Taken together, the rules do recover the first six colors in the sequence.
+
+That suggests a word can be more or less basic, along a scale. Orange is a good example: it ranked 24th of 91 in our combined score, even though it is on the classic list.
+
+## Where color words come from
+
+<Words
+  rows={[
+    ['Nahuatl', 'chichiltic', 'red', 'chili + a suffix that makes a color'],
+    ['Cantonese', '啡色', 'brown', 'coffee + color'],
+    ['Persian', 'قهوه ای', 'brown', 'coffee + suffix'],
+    ['Italian', 'marrone', 'brown', 'chestnut, used as it is'],
+    ['Mandarin', '橙色', 'orange', 'the fruit + color'],
+    ['Spanish', 'anaranjado', 'orange', 'the fruit + suffix'],
+    ['German', 'dunkelrot', 'dark red', 'dark + red'],
+  ]}
+/>

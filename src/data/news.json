@@ -1,0 +1,17 @@
+[
+  {"date": "2026-12", "text": "SwingState is on arXiv: a benchmark of AI forecasting on the 2026 midterms.", "link": "/publication/swingstate/"},
+  {"date": "2026-10", "text": "I’m an area chair for the October ACL Rolling Review cycle."},
+  {"date": "2026-08", "text": "I started my PhD at Carnegie Mellon, with Niloofar Mireshghallah and Sauvik Das."},
+  {"date": "2026-08", "text": "Patent: document graph extraction", "link": "/patents/#system-and-method-for-vision-assisted-approach-for-graph-structured-extraction-in-various-types-of-documents"},
+  {"date": "2026-06", "text": "Patent: information extraction", "link": "/patents/#method-and-system-for-information-extraction-and-aggregation"},
+  {"date": "2026-04", "text": "Patent: private table QA", "link": "/patents/#method-and-system-for-performing-table-question-answering-tasks-while-preserving-data-privacy"},
+  {"date": "2026-03", "text": "TASER was an oral presentation at EACL 2026.", "link": "/publication/2025-08-01-taser-table-agents-schema-guided/"},
+  {"date": "2026-03", "text": "“What Makes a Good Query?” is in the Findings of EACL 2026.", "link": "/publication/what-makes-a-good-query/"},
+  {"date": "2026-03", "text": "Patent: LLM code generation", "link": "/patents/#method-and-system-for-code-generation-by-large-language-models"},
+  {"date": "2026-02", "text": "The full QueryBandits paper is on arXiv.", "link": "/publication/2026-01-01-no-one-size-fits-all-querybandits/"},
+  {"date": "2026", "text": "Thinking Machines Lab gave me a $5,000 Tinker research grant."},
+  {"date": "2025-12", "text": "QueryBandits was at the NeurIPS workshop on language, agents and world models.", "link": "/publication/2025-08-01-querybandits-semantic-features/"},
+  {"date": "2025-02", "text": "HalluciBot was an oral at AAAI 2025, in the top 4% of submissions.", "link": "/publication/2024-04-01-hallucibot-h4r/"},
+  {"date": "2025-01", "text": "LAW was an oral at COLING 2025.", "link": "/publication/2024-12-01-law-legal-agentic-workflows/"},
+  {"date": "2024", "text": "I was awarded an NSF Graduate Research Fellowship."}
+]

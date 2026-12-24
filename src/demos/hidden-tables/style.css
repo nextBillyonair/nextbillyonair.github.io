@@ -1,0 +1,20 @@
+.hidden-t{display:grid;gap:14px}
+.hidden-t [hidden]{display:none}
+.hidden-t p{margin:0}
+.hidden-t .q{font-size:clamp(20px,2.6vw,26px);line-height:1.25;font-weight:600}
+.hidden-t table{width:100%;border-collapse:collapse;font-size:15px}
+.hidden-t th{text-align:left;padding:4px 6px 8px 0;border-bottom:3px solid #12100f;line-height:1.1}
+.hidden-t th small{display:block;font-weight:400;font-size:13px}
+.hidden-t td{height:30px;padding:3px 6px 3px 0;line-height:1.15}
+.hidden-t td.num{font-variant-numeric:tabular-nums}
+.hidden-t td i{display:block;height:20px;background:#234a31}
+.hidden-t tr:nth-child(even) td i{background:#2f6242}
+.hidden-t .line{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.hidden-t .line label{flex:0 0 130px;font-weight:600}
+.hidden-t .line>:not(label){flex:1 1 130px}
+.hidden-t pre{margin:0 0 12px;background:#e4eee4;color:#12100f;padding:12px;font-size:14px;line-height:1.5;white-space:pre-wrap;min-height:66px}
+.hidden-t .go{display:flex;flex-wrap:wrap;gap:8px}
+.hidden-t .reply{display:grid;gap:10px;justify-items:start}
+.hidden-t .reply p{font-weight:600;max-width:62ch}
+.hidden-t .ok{color:#1d5a33}.hidden-t .no{color:#a82a1c}
+@media(max-width:600px){.hidden-t .line label{flex-basis:100%}.hidden-t table{font-size:14px}}

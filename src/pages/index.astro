@@ -1,0 +1,78 @@
+---
+import { getImage, Image } from 'astro:assets';
+import bill from '../assets/bill.jpg';
+import Base from '../layouts/Base.astro';
+import Demo from '../components/Demo.astro';
+import { getNews, getPapers } from '../lib/content.js';
+import News from '../components/News.astro';
+import { advisors } from '../data/me.js';
+import patents from '../data/patents.json';
+const papers = await getPapers();
+const featured = papers.filter((p) => p.data.featured).sort((a, b) => a.data.featured - b.data.featured);
+// This year's papers: interactive ones first, unpublished ones last.
+const rank = ({ data: p }) => (p.kind === 'In progress' ? 99 : p.featured ?? 50);
+const latest = papers.filter((p) => p.data.year === papers[0].data.year).sort((a, b) => rank(a) - rank(b));
+const granted = patents.filter((p) => p.status === 'granted');
+const newPatents = granted.filter((p) => p.date.slice(0, 4) === granted[0].date.slice(0, 4));
+const prizes = papers.filter((p) => p.data.award);
+const news = (await getNews()).slice(0, 8);
+const og = await getImage({ src: bill, width: 1200, format: 'jpeg' });
+---
+<Base image={og.src}>
+  <div class="soft">
+  <nav class="jump" aria-label="On this page">
+    <a href="#news">What’s new</a><a href="#explore">Explore my research</a><a href="#papers">New papers</a><a href="#patents">New patents</a><a href="#awards">Awards</a>
+  </nav>
+  <section class="hero">
+    <div class="hello">
+      <h1>Hi, I’m <span>Bill&nbsp;Watson.</span></h1>
+      <p class="lead">AI agents are starting to make decisions on our behalf. Do they understand that what they choose today, seeing only part of the picture, has consequences tomorrow? And can they use that to choose better now?</p>
+      <p>I’m a first-year PhD student at Carnegie Mellon’s Language Technologies Institute, advised by <a href={advisors[0][1]}>{advisors[0][0]}</a> and <a href={advisors[1][1]}>{advisors[1][0]}</a>. I study how agents reason and behave in complex social and strategic settings, through contextual integrity, multi-agent simulations and game theory. I’m also interested in embodied systems and world models.</p>
+      <p>I previously worked in AI research and data science at Millennium, JPMorgan and S&P Global, and was awarded an NSF Graduate Research Fellowship in 2024.</p>
+      <p>Away from work I bake a very good sticky toffee pudding and make my own kimchi.</p>
+    </div>
+    <Image src={bill} alt="Bill Watson at a restaurant table, in front of dark floral wallpaper" widths={[480, 800, 1200, 1680]} sizes="(min-width: 1180px) 38vw, (min-width: 860px) 56vw, 100vw" loading="eager" fetchpriority="high" />
+    <aside class="news" aria-labelledby="news">
+      <h2 id="news">What’s new</h2>
+      <News items={news} />
+      <a class="more" href="/news/">All news</a>
+    </aside>
+  </section>
+  <nav class="tiles" aria-label="Interactive papers">
+    <h2 id="explore">Explore my research</h2>
+    <ul>{featured.map(({ id, data: p }) => <li class={p.color}><a href={`#play-${p.demo}`}>{p.hook}</a></li>)}</ul>
+  </nav>
+  {featured.map(({ data: p }, i) => (
+    <details class={`play ${p.color}`} id={`play-${p.demo}`} open={i === 0}>
+      <summary><h2>{p.hook}</h2><span class="hint">{p.short}</span></summary>
+      <div class="band">
+        <div class="pitch"><p>{p.invite}</p></div>
+        <Demo name={p.demo} />
+        <p class="after"><b>The paper:</b> {p.summary} {p.venue}{p.award && `, ${p.award.toLowerCase()}`}. <a href={`/publication/${p.path}/`}>See what we found</a></p>
+      </div>
+    </details>
+  ))}
+  <section class="plain-band split four">
+    <div>
+      <h2 id="papers">New papers</h2>
+      <ul class="list">{latest.map(({ data: p }) => <li><a href={`/publication/${p.path}/`}>{p.short ?? p.title}</a><p>{p.summary}</p><p class="meta">{p.venue}</p></li>)}</ul>
+    </div>
+    <div>
+      <h2 id="patents">New patents</h2>
+      <ul class="list">{newPatents.map((p) => <li><a href={`/patents/#${p.path}`}>{p.short ?? p.title}</a><p>{p.summary}</p><p class="meta">{p.number.split(' (')[0]}</p></li>)}</ul>
+    </div>
+    <div>
+      <h2 id="awards">Awards and talks</h2>
+      <ul class="list">{prizes.map(({ data: p }) => <li><a href={`/publication/${p.path}/`}>{p.short ?? p.title}</a><p>{p.award}, {p.venue}</p></li>)}</ul>
+    </div>
+    <div>
+      <h2>Everything else</h2>
+      <ul class="list">
+        <li><a href="/publications/">All {papers.length} papers and reports</a><p>Search them, or filter by topic.</p></li>
+        <li><a href="/patents/">{patents.length} patents and applications</a><p>{patents.filter((p) => p.status === 'granted').length} granted so far, most of them from my time at JPMorgan.</p></li>
+        <li><a href="/cv/">CV</a><p>Where I’ve studied and worked.</p></li>
+      </ul>
+    </div>
+  </section>
+  </div>
+</Base>

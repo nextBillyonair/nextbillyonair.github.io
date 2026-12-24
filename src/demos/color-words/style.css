@@ -1,0 +1,13 @@
+.hues{display:grid;gap:14px}
+.hues p{margin:0}
+.hues label{font-size:clamp(20px,2.6vw,26px);font-weight:600}
+.hues input{width:100%;height:44px;margin:0;accent-color:#12100f;cursor:pointer}
+.words{display:flex;flex-wrap:wrap;gap:6px 14px}
+.words span{display:flex;align-items:center;gap:6px;font-weight:600}
+.words span i{width:18px;height:18px;border:2px solid #12100f}
+.words .off{opacity:.3;font-weight:400}
+.chart{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));cursor:pointer;border:3px solid #12100f}
+.chart i{aspect-ratio:1;display:grid;place-items:center;transition:background-color .35s}
+.chart i::after{content:"";width:46%;aspect-ratio:1;border-radius:50%;background:var(--c)}
+.chart .on{outline:3px solid #12100f;outline-offset:-1px;box-shadow:inset 0 0 0 2px #fff;z-index:1}
+.tell{min-height:3em}

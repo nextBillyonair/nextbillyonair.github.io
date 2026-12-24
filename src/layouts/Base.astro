@@ -1,0 +1,46 @@
+---
+import '@fontsource-variable/familjen-grotesk';
+import '@fontsource-variable/literata';
+import '../styles.css';
+import { me } from '../data/me.js';
+import { getPosts } from '../lib/content.js';
+const { title, description = 'Bill Watson studies how AI agents reason and behave in complex social and strategic settings. Explore his papers through interactive demos.', image } = Astro.props;
+const posts = await getPosts();
+// Writing appears in the menu as soon as there is a published post.
+const nav = [['News', '/news/'], ['Papers', '/publications/'], ...(posts.length ? [['Writing', '/writing/']] : []), ['Patents', '/patents/'], ['CV', '/cv/']];
+const here = Astro.url.pathname;
+const full = title ? `${title} | ${me.name}` : me.name;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>{full}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={new URL(here, Astro.site)} />
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+    <meta property="og:title" content={full} />
+    <meta property="og:description" content={description} />
+    {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
+    <link rel="canonical" href={new URL(here, Astro.site)} />
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title={me.name} href="/feed.xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="home" href="/">{me.name}</a>
+      <nav aria-label="Main">
+        {nav.map(([t, u]) => <a href={u} aria-current={here.startsWith(u) ? 'page' : undefined}>{t}</a>)}
+      </nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="foot">
+      <p>Want to talk about any of this? LinkedIn is the easiest place to reach me.</p>
+      <ul>{me.links.map(([t, u]) => <li><a href={u}>{t}</a></li>)}<li><a href="/feed.xml">Feed</a></li></ul>
+    </footer>
+    <script>import '../scripts/site.js';</script>
+  </body>
+</html>
