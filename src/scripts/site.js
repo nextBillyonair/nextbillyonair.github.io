@@ -11,6 +11,30 @@ document.addEventListener('click', async (e) => {
   setTimeout(() => (b.textContent = label), 2000);
 });
 
+// Abstracts slide open and shut. Without this script they still open, just without the motion.
+document.addEventListener('click', (e) => {
+  const summary = e.target.closest('.list summary');
+  if (!summary || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  e.preventDefault();
+  const box = summary.parentElement;
+  const fold = box.querySelector('.fold');
+  const opening = !box.open || box.classList.contains('closing');
+  // Start from wherever a half-finished slide is now.
+  const from = box.open ? fold.offsetHeight : 0;
+  fold.getAnimations().forEach((a) => a.cancel());
+  box.open = true;
+  box.classList.toggle('closing', !opening);
+  const to = opening ? fold.scrollHeight : 0;
+  const slide = fold.animate(
+    { height: [`${from}px`, `${to}px`], opacity: [from ? 1 : 0, opening ? 1 : 0] },
+    { duration: 300, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'forwards' },
+  );
+  slide.onfinish = () => {
+    if (!opening) { box.open = false; box.classList.remove('closing'); }
+    slide.cancel();
+  };
+});
+
 // Filters on the publications page.
 export function setup(root = document) {
   findDemos(root);

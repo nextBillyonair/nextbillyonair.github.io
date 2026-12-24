@@ -22,5 +22,5 @@ const extra = (p.extra ?? []).map(({ label, url }) => {
     {p.kind !== 'In progress' && <button type="button" class="button line" data-copy={`bib-${p.path}`} aria-describedby={`t-${p.path}`}>Cite</button>}
   </div>
   {p.kind !== 'In progress' && <pre id={`bib-${p.path}`} tabindex="0" hidden><code>{bibtex(paper)}</code></pre>}
-  {p.abstract && <details><summary aria-describedby={`t-${p.path}`}>Abstract</summary><p>{p.abstract}</p></details>}
+  {p.abstract && <details><summary aria-describedby={`t-${p.path}`}>Abstract</summary><div class="fold"><blockquote>{p.abstract}</blockquote></div></details>}
 </li>
