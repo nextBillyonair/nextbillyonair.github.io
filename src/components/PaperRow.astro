@@ -1,6 +1,7 @@
 ---
-import { arxivUrl } from '../lib/content.js';
-const { paper: { data: p } } = Astro.props;
+import { arxivUrl, bibtex } from '../lib/content.js';
+const { paper } = Astro.props;
+const p = paper.data;
 const name = p.short ?? p.title;
 const read = p.kind === 'Report' ? 'Report' : 'Paper';
 // "See the award" becomes "Award" in the list.
@@ -9,10 +10,17 @@ const extra = (p.extra ?? []).map(({ label, url }) => {
   return { url, word: word[0].toUpperCase() + word.slice(1) };
 });
 ---
-<li data-topics={p.topics.join('|')} data-play={p.demo ? '' : undefined} data-abstract={p.abstract}>
-  <a href={`/publication/${p.path}/`}>{p.title}</a>
+<li data-topics={p.topics.join('|')} data-play={p.demo ? '' : undefined}>
+  <a id={`t-${p.path}`} href={`/publication/${p.path}/`}>{p.title}</a>
   <p class="by">{p.authors.map((a, i) => <>{i > 0 && ', '}{a === 'William Watson' ? <b>{a}</b> : a}</>)}</p>
   <p>{p.summary}</p>
-  <p class="meta"><span>{p.venue}</span>{p.award && <mark>{p.award}</mark>}{p.demo && <mark class="play">Interactive</mark>}
-    {p.link && <a href={p.link} aria-label={`${read}: ${name}`}>{read}</a>}{p.arxiv && <a href={arxivUrl(p.arxiv)} aria-label={`arXiv: ${name}`}>arXiv</a>}{extra.map((x) => <a href={x.url} aria-label={`${x.word}: ${name}`}>{x.word}</a>)}</p>
+  <p class="meta"><span>{p.venue}</span>{p.award && <mark>{p.award}</mark>}{p.demo && <mark class="play">Interactive</mark>}</p>
+  <div class="tools">
+    {p.link && <a class="button" href={p.link} aria-label={`${read}: ${name}`}>{read}</a>}
+    {p.arxiv && <a class:list={['button', { line: p.link }]} href={arxivUrl(p.arxiv)} aria-label={`arXiv: ${name}`}>arXiv</a>}
+    {extra.map((x) => <a class="button line" href={x.url} aria-label={`${x.word}: ${name}`}>{x.word}</a>)}
+    {p.kind !== 'In progress' && <button type="button" class="button line" data-copy={`bib-${p.path}`} aria-describedby={`t-${p.path}`}>Cite</button>}
+  </div>
+  {p.kind !== 'In progress' && <pre id={`bib-${p.path}`} tabindex="0" hidden><code>{bibtex(paper)}</code></pre>}
+  {p.abstract && <details><summary aria-describedby={`t-${p.path}`}>Abstract</summary><p>{p.abstract}</p></details>}
 </li>
