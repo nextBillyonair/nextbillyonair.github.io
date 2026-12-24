@@ -19,6 +19,7 @@ const extra = (p.extra ?? []).map(({ label, url }) => {
     {p.link && <a class="button" href={p.link} aria-label={`${read}: ${name}`}>{read}</a>}
     {p.arxiv && <a class:list={['button', { line: p.link }]} href={arxivUrl(p.arxiv)} aria-label={`arXiv: ${name}`}>arXiv</a>}
     {extra.map((x) => <a class="button line" href={x.url} aria-label={`${x.word}: ${name}`}>{x.word}</a>)}
+    {p.site && <a class="button line" href={p.site} aria-label={`Website: ${name}`}>Website</a>}
     {p.kind !== 'In progress' && <button type="button" class="button line" data-copy={`bib-${p.path}`} aria-describedby={`t-${p.path}`}>Cite</button>}
   </div>
   {p.kind !== 'In progress' && <pre id={`bib-${p.path}`} tabindex="0" hidden><code>{bibtex(paper)}</code></pre>}
