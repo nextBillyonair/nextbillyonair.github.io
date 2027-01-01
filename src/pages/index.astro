@@ -7,7 +7,7 @@ import { getNews, getPapers } from '../lib/content.js';
 import News from '../components/News.astro';
 import PatentLink from '../components/PatentLink.astro';
 import FindMe from '../components/FindMe.astro';
-import { advisors, lab } from '../data/me.js';
+import Advisors from '../components/Advisors.astro';
 import patents from '../data/patents.json';
 const papers = await getPapers();
 const featured = papers.filter((p) => p.data.featured).sort((a, b) => a.data.featured - b.data.featured);
@@ -30,7 +30,7 @@ const og = await getImage({ src: bill, width: 1200, format: 'jpeg' });
       <h1>Hi, I’m <span>Bill&nbsp;Watson.</span></h1>
       <p class="lead">AI agents are starting to make decisions on our behalf. Do they understand that what they choose today, seeing only part of the picture, has consequences tomorrow? And can they use that to choose better now?</p>
       <FindMe />
-      <p>I’m a first-year PhD student at Carnegie Mellon’s Language Technologies Institute, advised by <a href={advisors[0][1]}>{advisors[0][0]}</a> and <a href={advisors[1][1]}>{advisors[1][0]}</a>, and part of the <a href={lab[1]}>{lab[0]}</a>. I study how agents reason and behave in complex social and strategic settings, through contextual integrity, multi-agent simulations and game theory. I’m also interested in embodied systems and world models.</p>
+      <p>I’m a first-year PhD student at Carnegie Mellon’s Language Technologies Institute, advised by <Advisors />. I study how agents reason and behave in complex social and strategic settings, through contextual integrity, multi-agent simulations and game theory. I’m also interested in embodied systems and world models.</p>
       <p>I previously worked in AI research and data science at Millennium, JPMorgan and S&P Global, and was awarded an NSF Graduate Research Fellowship in 2024.</p>
       <p>Away from work I bake a very good sticky toffee pudding and make my own kimchi.</p>
     </div>

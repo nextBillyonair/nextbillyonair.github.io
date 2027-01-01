@@ -28,6 +28,8 @@ img{display:block;max-width:100%}
 .find{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:0 26px}
 .find a{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-weight:600}.find svg{flex:none}
 .hello .find+p{margin-top:10px}
+@media(max-width:600px){.find{gap:0 14px}.find a{gap:6px;font-size:16px}.find svg{width:19px;height:19px}}
+.lab{font-size:.84em;color:var(--soft);white-space:nowrap}.list .lab a{font-size:inherit;font-weight:400}
 .lead{font-size:clamp(20px,2vw,25px);line-height:1.32;text-wrap:pretty}
 
 .news{grid-column:1/-1;background:var(--yolk);padding:28px var(--gut)}

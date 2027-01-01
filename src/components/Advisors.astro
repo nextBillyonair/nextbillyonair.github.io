@@ -1,0 +1,5 @@
+---
+// Your advisors, each with a small link to their lab. The names and addresses come from me.js.
+import { advisors } from '../data/me.js';
+---
+{advisors.map(([name, url, lab, labUrl], i) => <>{i > 0 && ' and '}<a class="plain-link" href={url}>{name}</a> <small class="lab">(<a href={labUrl}>{lab}</a>)</small></>)}

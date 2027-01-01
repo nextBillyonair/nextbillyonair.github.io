@@ -6,19 +6,19 @@ export const me = {
     ['Google Scholar', 'https://scholar.google.com/citations?user=4pujax8AAAAJ'],
     ['GitHub', 'https://github.com/nextBillyonair'],
     ['LinkedIn', 'https://www.linkedin.com/in/nextbillyonair'],
+    ['X', 'https://x.com/bwatsz'],
     ['ORCID', 'https://orcid.org/0000-0001-5516-262X'],
   ],
 };
 
-export const lab = ['Looni Lab', 'https://looni-lab.github.io/'];
-
+// Name, website, lab, lab website.
 export const advisors = [
-  ['Niloofar Mireshghallah', 'https://mireshghallah.github.io/'],
-  ['Sauvik Das', 'https://sauvikdas.com/about'],
+  ['Niloofar Mireshghallah', 'https://mireshghallah.github.io/', 'Looni Lab', 'https://looni-lab.github.io/'],
+  ['Sauvik Das', 'https://sauvikdas.com/about', 'SPUD Lab', 'https://cmu-spuds.github.io/'],
 ];
 
 export const education = [
-  { when: '2026 to now', what: 'PhD in Language and Information Technologies', where: 'Carnegie Mellon University', note: 'Language Technologies Institute. Expected graduation in 2031.', links: advisors },
+  { when: '2026 to now', what: 'PhD in Language and Information Technologies', where: 'Carnegie Mellon University', note: 'Language Technologies Institute. Expected graduation in 2031.', advised: true },
   { when: '2018 to 2019', what: 'M.S.E. in Computer Science', where: 'Johns Hopkins University' },
   { when: '2014 to 2018', what: 'B.S. in Computer Science, minor in Applied Mathematics and Statistics', where: 'Johns Hopkins University', note: 'Departmental Honors, University General Honors and Upsilon Pi Epsilon.' },
 ];
