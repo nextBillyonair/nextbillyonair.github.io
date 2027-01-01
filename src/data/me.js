@@ -10,6 +10,8 @@ export const me = {
   ],
 };
 
+export const lab = ['Looni Lab', 'https://looni-lab.github.io/'];
+
 export const advisors = [
   ['Niloofar Mireshghallah', 'https://mireshghallah.github.io/'],
   ['Sauvik Das', 'https://sauvikdas.com/about'],
@@ -47,7 +49,7 @@ export const more = {
   ],
   Reviewing: [
     ['Area chair, ACL Rolling Review', 'May 2026 cycle (EMNLP and AACL) and October 2026 cycle (NAACL and COLING 2027)'],
-    ['Program committee, 2027', 'AAAI and ICLR'],
+    ['Program committee, 2027', 'AAAI, ICLR, ICML and COLING System Demonstrations'],
     ['Program committee, 2026', 'AAAI, ICLR, ICML, NeurIPS and ICAIF'],
     ['Program committee, 2024 and 2025', 'ICAIF'],
     ['Primary reviewer, 2023', 'EMNLP'],

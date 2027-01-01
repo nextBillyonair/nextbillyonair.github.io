@@ -1,0 +1,35 @@
+.kp{display:grid;gap:18px}
+.kp [hidden]{display:none!important}
+.kp p{margin:0;max-width:62ch}
+.kp .top-line{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px}
+.kp .tally{font-weight:700;font-variant-numeric:tabular-nums}
+.kp .label{font-size:15px;font-weight:700}
+.play-area{display:grid;gap:14px;justify-items:start}
+.kp .new{width:100%;min-height:128px;padding:16px 18px;background:#ffd23a}
+.kp .note{margin-top:8px;font-size:clamp(21px,2.6vw,27px);font-weight:700;line-height:1.2;text-wrap:balance}
+.kp .or{margin-top:6px}
+.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%}
+.slots button{min-height:118px;padding:14px;border:2px solid #12100f;background:#fff;color:#12100f;font:600 17px/1.25 var(--sans);text-align:left;cursor:pointer;display:flex;align-items:flex-start}
+@media(hover:hover){.slots button:hover{background:#f6e3dd;text-decoration:line-through;text-decoration-thickness:2px}}
+.slots button:active{background:#f6e3dd}
+.kp .lost{min-height:3em;font-size:15px;color:#5b5350}
+@media(max-width:600px){.slots{grid-template-columns:minmax(0,1fr)}.slots button{min-height:60px;align-items:center;padding:10px 14px}.kp .new{min-height:112px}.play-area>.button{width:100%;justify-content:center}}
+.new.in{animation:kp-in .28s ease-out}
+.slots .in{animation:kp-kept .7s ease-out}
+@keyframes kp-in{from{transform:translateY(-14px);opacity:0}}
+@keyframes kp-kept{from{background:#ffd23a}}
+.kp .result{display:grid;gap:20px;justify-items:start}
+.kp h3{font-size:clamp(21px,2.6vw,27px);line-height:1.2;outline:0}
+.tasks{list-style:none;margin:0;padding:0;width:100%;display:grid;gap:8px}
+.tasks li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:12px 14px;line-height:1.3}
+.tasks .ok{background:#d3e3d4}.tasks .no{background:#f8ddd2}
+.tasks .mark{font-weight:700}.tasks .no .mark{color:#a32a1d}.tasks .ok .mark{color:#234a31}
+.tasks .need{grid-column:1/-1;font-size:15px}
+.kp .rows{width:100%}.kp .rows .label{margin-bottom:10px}
+.kp table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;line-height:1.2}
+.kp caption{text-align:left;font-size:15px;font-weight:700;padding-bottom:6px}
+.kp :is(th,td){padding:10px 6px;text-align:right;border-top:1px solid #d9cfc9;vertical-align:top}
+.kp thead :is(th,td){border:0;font-size:15px}
+.kp th:first-child{text-align:left;padding-left:0}
+.kp .top-score{font-weight:700;background:#d3e3d4}
+@media(max-width:600px){.kp table{font-size:15px}.kp thead th{font-size:14px}.kp :is(th,td){padding:10px 4px}}

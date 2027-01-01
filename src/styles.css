@@ -25,6 +25,9 @@ img{display:block;max-width:100%}
 .hero img{width:100%;height:100%;object-fit:cover;object-position:40% 30%;max-height:680px}
 .hello{padding:clamp(28px,4vw,64px) clamp(20px,3vw,48px) clamp(28px,4vw,56px) var(--gut);align-self:center}
 .hello p{margin:16px 0 0;max-width:48ch}
+.find{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:0 26px}
+.find a{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-weight:600}.find svg{flex:none}
+.hello .find+p{margin-top:10px}
 .lead{font-size:clamp(20px,2vw,25px);line-height:1.32;text-wrap:pretty}
 
 .news{grid-column:1/-1;background:var(--yolk);padding:28px var(--gut)}
@@ -40,6 +43,7 @@ img{display:block;max-width:100%}
 .tiles{background:var(--black);color:#fff;padding:28px 0 0}
 .tiles h2{padding:0 var(--gut) 20px}
 .tiles ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(50%,180px),1fr))}
+@media(min-width:900px) and (max-width:1279px){.tiles ul{grid-template-columns:repeat(3,1fr)}.tiles li:nth-child(3n+1) a{padding-left:var(--gut)}}
 @media(max-width:899px){.tiles ul{grid-template-columns:1fr 1fr}.tiles li:first-child:nth-last-child(odd){grid-column:1/-1}}
 .tiles a{display:block;height:100%;min-height:128px;padding:18px;font-size:20px;line-height:1.2;font-weight:600;text-decoration:none;text-wrap:balance}
 .tiles li:first-child a{padding-left:var(--gut)}
