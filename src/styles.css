@@ -188,3 +188,7 @@ h1 span{white-space:nowrap}
 .story h4{margin:24px 0 0;font:700 19px/1.2 var(--sans)}.story h4:first-child{margin-top:0}
 .list .story p{margin:8px 0 0}.list .story a{font-size:inherit}.story .bars,.story .film{margin:18px 0 0}.story .words{margin:12px 0 0}
 @media(max-width:860px){.explore:not(.words-only) .fold{margin-inline:calc(var(--gut)*-1)}.explore:not(.words-only) .panel{padding:18px var(--gut);border-radius:0}.panel .demo{margin-inline:calc(var(--gut)*-1 + 8px)}}
+
+/* Colored key words in the intro. */
+.soft .key{background:none;color:var(--key)}
+.soft .key.coral{--key:#a82a1c}.soft .key.leaf{--key:var(--leaf)}.soft .key.plum{--key:var(--plum)}
